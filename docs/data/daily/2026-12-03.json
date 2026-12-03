@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-03",
+  "title": "欧元区通胀降温，韩国芯片出口创新高，中国调整机器人出口规则",
+  "mainThemes": [
+    "欧元区通胀回落，但能源成本仍是政策和市场焦点",
+    "韩国出口创纪录，芯片需求支撑亚洲贸易",
+    "中国将管制部分机器人出口，企业也在推进海外本地化"
+  ],
+  "watchNext": [
+    "关注美国11月就业报告",
+    "跟踪欧盟碳边境规则正式通过进度",
+    "关注机器人出口管制生效前的企业合规安排"
+  ],
+  "windowStart": "2026-11-27T09:11:49+08:00",
+  "windowEnd": "2026-12-03T22:24:48+08:00",
+  "linksCheckedBy": "browser",
+  "linksCheckedAt": "2026-12-03T22:26:12+08:00",
+  "articles": [
+    {
+      "id": "2026-12-03-01",
+      "rank": 1,
+      "region": "国际",
+      "category": "宏观",
+      "title": "欧元区11月通胀初值降至3.7%",
+      "summary": "欧盟统计局估计，欧元区11月通胀率同比为3.7%，低于10月的4.0%。能源价格同比上涨18.1%，涨幅低于上月的21.0%。",
+      "whyImportant": "能源涨幅收窄推动通胀降温，但总体指标仍显著高于2%。",
+      "publishedAt": "2026-12-01",
+      "eventTime": "11月通胀初值",
+      "source": "Eurostat",
+      "sourceUrl": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Euro area annual inflation down to 3.7%",
+        "note": "欧盟统计局估计，欧元区11月通胀率同比为3.7%，低于10月的4.0%。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-02",
+      "rank": 2,
+      "region": "中国",
+      "category": "政策",
+      "title": "中国央行将评估AI对货币政策和金融稳定的影响",
+      "summary": "中国央行行长表示，央行将评估AI对经济增长、货币政策和金融稳定的影响，并继续保持政策支持。央行也将加强对科技创新企业的金融支持。",
+      "whyImportant": "AI被纳入央行的政策评估，但这次表态不是新的利率决定。",
+      "publishedAt": "2026-12-03",
+      "eventTime": "12月3日报道",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40451879",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "China's central bank to assess AI impact, keep policy supportive, governor says",
+        "note": "中国央行行长表示，央行将评估AI对经济增长、货币政策和金融稳定的影响，并继续保持政策支持。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-03",
+      "rank": 3,
+      "region": "国际",
+      "category": "芯片",
+      "title": "韩国11月出口额翻倍，创月度纪录",
+      "summary": "韩国11月出口额同比增长100.2%，达到1,216.4亿美元。AI相关需求推动半导体销售创纪录。",
+      "whyImportant": "韩国芯片出口是观察全球算力投资需求的重要指标。",
+      "publishedAt": "2026-11-30T19:47:00-05:00",
+      "eventTime": "12月1日公布11月数据",
+      "source": "Reuters / Investing.com",
+      "sourceUrl": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "South Korea November exports double to record on chip boom",
+        "note": "韩国11月出口额同比增长100.2%，达到1,216.4亿美元。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-04",
+      "rank": 4,
+      "region": "中国",
+      "category": "政策",
+      "title": "中国将对部分高性能机器人实施出口管制",
+      "summary": "据报道，新规覆盖部分高性能机器人、关键部件及相关软件，定于12月29日生效。管制针对所列物项，并非对所有机器人出口的全面禁令。",
+      "whyImportant": "依赖相关部件的境外制造商需要评估供货和合规变化。",
+      "publishedAt": "2026-12-01T22:00:00+08:00",
+      "eventTime": "11月底公布措施",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "China’s new robotics export controls will harm US innovation, analysts warn",
+        "note": "据报道，新规覆盖部分高性能机器人、关键部件及相关软件，定于12月29日生效。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-05",
+      "rank": 5,
+      "region": "国际",
+      "category": "政策",
+      "title": "欧盟就扩大碳边境调节机制范围达成政治协议",
+      "summary": "欧洲议会和欧盟理事会就修订达成政治协议，计划从2028年1月起纳入417个下游产品税号，重点涉及钢铝含量较高的商品。修订仍需正式通过。",
+      "whyImportant": "进口商须关注产品适用范围和碳排放申报要求。",
+      "publishedAt": "2026-12-01",
+      "eventTime": "12月1日欧委会公告",
+      "source": "European Commission",
+      "sourceUrl": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism",
+        "note": "欧洲议会和欧盟理事会就修订达成政治协议，计划从2028年1月起纳入417个下游产品税号，重点涉及钢铝含量较高的商品。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-06",
+      "rank": 6,
+      "region": "中国",
+      "category": "宏观",
+      "title": "中国11月民间制造业PMI降至51.6",
+      "summary": "标普全球编制的RatingDog制造业PMI从10月的52.0降至11月的51.6。指数仍高于50，但新订单与出口销售增速减弱。",
+      "whyImportant": "民间制造业调查仍指向扩张，需求增长却在放缓。",
+      "publishedAt": "2026-11-30T20:48:00-05:00",
+      "eventTime": "12月1日公布11月调查",
+      "source": "Reuters / Investing.com",
+      "sourceUrl": "https://www.investing.com/news/economy-news/china-factory-activity-expands-at-slowest-pace-in-3-months-private-pmi-shows-5057262",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
+        "note": "标普全球编制的RatingDog制造业PMI从10月的52.0降至11月的51.6。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-07",
+      "rank": 7,
+      "region": "国际",
+      "category": "能源",
+      "title": "国际油价12月1日盘中涨逾4%",
+      "summary": "12月1日17:27 GMT，布伦特原油期货上涨4.25%至每桶94.28美元，WTI上涨4.42%至每桶86.04美元。市场同时关注中东供应风险和需求改善迹象。",
+      "whyImportant": "这是盘中报价，反映供需不确定性仍能引发显著波动。",
+      "publishedAt": "2026-12-02",
+      "eventTime": "12月1日盘中",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40451675",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Oil rises over 4pc as demand rebounds, ME supply disrupted",
+        "note": "12月1日17:27 GMT，布伦特原油期货上涨4.25%至每桶94.28美元，WTI上涨4.42%至每桶86.04美元。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-08",
+      "rank": 8,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国10月职位空缺约770万个",
+      "summary": "美国劳工统计局公布，10月职位空缺约770万个，较上月变化不大。这是职位空缺调查，不等于当月新增就业人数。",
+      "whyImportant": "用工需求为判断美国就业市场提供另一项指标。",
+      "publishedAt": "2026-12-01T10:00:00-05:00",
+      "eventTime": "12月1日发布10月数据",
+      "source": "U.S. Bureau of Labor Statistics",
+      "sourceUrl": "https://www.bls.gov/news.release/jolts.htm",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Job Openings and Labor Turnover Survey News Release",
+        "note": "美国劳工统计局公布，10月职位空缺约770万个，较上月变化不大。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-09",
+      "rank": 9,
+      "region": "国际",
+      "category": "宏观",
+      "title": "澳大利亚三季度GDP环比增长0.3%",
+      "summary": "澳大利亚三季度GDP环比增长0.3%，低于市场预期的0.5%。同比增速放缓至1.9%。",
+      "whyImportant": "增长不及预期，令央行在控制通胀和支持需求之间面临取舍。",
+      "publishedAt": "2026-12-02",
+      "eventTime": "12月2日公布三季度数据",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40451731",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Australia, NZ dollars lag as US yields climb, GDP disappoints",
+        "note": "澳大利亚三季度GDP环比增长0.3%，低于市场预期的0.5%。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-10",
+      "rank": 10,
+      "region": "中国",
+      "category": "公司",
+      "title": "比亚迪拟增加在匈牙利的投资并扩建客车厂",
+      "summary": "比亚迪表示将增加在匈牙利的投资、扩建客车工厂，并加强与当地供应商合作。公司计划2027年在塞格德乘用车工厂开始生产。",
+      "whyImportant": "扩建反映比亚迪在欧洲推动本地生产和采购的实际进展。",
+      "publishedAt": "2026-12-03",
+      "eventTime": "12月3日公司表态",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/40451892",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "China's BYD to increase investment in Hungary, expand bus factory",
+        "note": "比亚迪表示将增加在匈牙利的投资、扩建客车工厂，并加强与当地供应商合作。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-11",
+      "rank": 11,
+      "region": "国际",
+      "category": "AI",
+      "title": "AWS将提供可在企业自有数据中心运行的Claude",
+      "summary": "AWS与Anthropic宣布，企业将可通过AWS托管基础设施，在自有数据中心运行Claude。该方案仍由AWS提供和管理部分基础设施。",
+      "whyImportant": "对强调数据驻留的企业而言，多了一种采用闭源模型的方式。",
+      "publishedAt": "2026-12-01T06:00:00-08:00",
+      "eventTime": "12月1日AWS大会",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "note": "AWS与Anthropic宣布，企业将可通过AWS托管基础设施，在自有数据中心运行Claude。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-12",
+      "rank": 12,
+      "region": "国际",
+      "category": "能源",
+      "title": "OPEC+主要成员结束会议，未公布2027年产量目标",
+      "summary": "OPEC+部分成员开会讨论石油市场与供应安全，会后没有披露2027年产量目标。成员对能源供应受扰表达了关切。",
+      "whyImportant": "缺少新的产量指引，使明年供应预期仍有较大不确定性。",
+      "publishedAt": "2026-11-29T19:52:03Z",
+      "eventTime": "11月29日会议",
+      "source": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/opec-oil-production-iran-russia-2027-e5c80bd54ebd8c28e051ccdc209a0baa",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+        "note": "OPEC+部分成员开会讨论石油市场与供应安全，会后没有披露2027年产量目标。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-13",
+      "rank": 13,
+      "region": "中国",
+      "category": "市场",
+      "title": "中国内地资金在科技股波动中净买入港股",
+      "summary": "《南华早报》报道，内地投资者在港股面临AI板块抛售时净买入约15亿美元。该数字是资金净流入，不代表科技股已全面恢复。",
+      "whyImportant": "南向资金是观察港股流动性及投资者风险偏好的一个窗口。",
+      "publishedAt": "2026-12-03T13:00:00+08:00",
+      "eventTime": "12月3日报道",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
+        "note": "《南华早报》报道，内地投资者在港股面临AI板块抛售时净买入约15亿美元。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-14",
+      "rank": 14,
+      "region": "国际",
+      "category": "公司",
+      "title": "Character.AI破产程序中的拟议数据出售引发隐私关注",
+      "summary": "据报道，Character.AI破产程序中出现一项拟议交易，未公开身份的竞买方拟以1,000万美元收购用户数据。交易尚未完成。",
+      "whyImportant": "此案凸显AI平台倒闭时，用户对话等资料如何处置的问题。",
+      "publishedAt": "2026-12-01T13:21:00-08:00",
+      "eventTime": "12月1日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "note": "据报道，Character.AI破产程序中出现一项拟议交易，未公开身份的竞买方拟以1,000万美元收购用户数据。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-15",
+      "rank": 15,
+      "region": "国际",
+      "category": "市场",
+      "title": "印尼盾盘中触及历史低位",
+      "summary": "印尼盾12月1日一度跌至1美元兑18,397印尼盾，随后在亚洲尾盘回升至约18,370。报道指出，资金外流和财政政策担忧对汇率形成压力。",
+      "whyImportant": "持续的汇率压力会增加进口成本，也会使货币政策更难平衡。",
+      "publishedAt": "2026-12-02",
+      "eventTime": "12月1日亚洲交易",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40451632",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Rupiah hits record low on fiscal woes",
+        "note": "印尼盾12月1日一度跌至1美元兑18,397印尼盾，随后在亚洲尾盘回升至约18,370。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-16",
+      "rank": 16,
+      "region": "国际",
+      "category": "芯片",
+      "title": "英伟达与SpaceX公布面向轨道算力的计算系统",
+      "summary": "新增进展：英伟达公布与SpaceX共同设计的Kyber Galaxy计算系统，并预计2027年可供客户使用。此前公布的是卫星部署许可，此次是硬件方案；系统尚未在轨部署。",
+      "whyImportant": "轨道算力开始有了具体硬件选项，但成本和可靠性仍待验证。",
+      "publishedAt": "2026-12-01T13:31:00-08:00",
+      "eventTime": "12月1日硬件披露",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "note": "新增进展：英伟达公布与SpaceX共同设计的Kyber Galaxy计算系统，并预计2027年可供客户使用。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-17",
+      "rank": 17,
+      "region": "国际",
+      "category": "市场",
+      "title": "日本日经指数连涨第五日，AI股走强",
+      "summary": "12月2日，日经225指数上涨2.12%，收于61,632.78点，连续第五个交易日上涨。东证指数同期上涨0.88%。",
+      "whyImportant": "科技与芯片股票带动日经反弹，两大指数涨幅的差异也显示板块分化。",
+      "publishedAt": "2026-12-02",
+      "eventTime": "12月2日东京股市收盘",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40451732",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Japan's Nikkei climbs to near 3-week high as AI stocks gain",
+        "note": "12月2日，日经225指数上涨2.12%，收于61,632.78点，连续第五个交易日上涨。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-18",
+      "rank": 18,
+      "region": "国际",
+      "category": "公司",
+      "title": "英国软件收购商Aries Global获5亿美元融资",
+      "summary": "Aries Global获得General Catalyst旗下基金提供的5亿美元非稀释性增长融资。公司收购已有客户的软件企业，并尝试用AI改善产品与经营。",
+      "whyImportant": "这反映投资者也在为改造现有软件业务提供资金，而不只是投资新模型。",
+      "publishedAt": "2026-12-01T00:00:00-08:00",
+      "eventTime": "12月1日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "note": "Aries Global获得General Catalyst旗下基金提供的5亿美元非稀释性增长融资。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-19",
+      "rank": 19,
+      "region": "国际",
+      "category": "宏观",
+      "title": "泰国商界联合机构预计今年GDP增长2.6%",
+      "summary": "泰国一个主要商界联合机构预计，2026年经济增长2.6%，此前预测区间为2.4%至2.8%。该机构预计全年出口增长20%。",
+      "whyImportant": "这是行业机构预测，显示其仍将出口视为关键增长驱动力。",
+      "publishedAt": "2026-12-02",
+      "eventTime": "12月2日公布预测",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/40451719/thai-business-group-sees-2026-gdp-growth-at-26",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Thai business group sees 2026 GDP growth at 2.6%",
+        "note": "泰国一个主要商界联合机构预计，2026年经济增长2.6%，此前预测区间为2.4%至2.8%。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    },
+    {
+      "id": "2026-12-03-20",
+      "rank": 20,
+      "region": "国际",
+      "category": "市场",
+      "title": "美股科技板块走弱，标普和纳指结束三连涨",
+      "summary": "美国12月2日交易中科技股落后于大盘，标普500和纳斯达克指数结束连续三个交易日上涨。美债收益率走高，投资者等待美国就业报告。",
+      "whyImportant": "市场继续依据增长与利率预期调整科技板块估值。",
+      "publishedAt": "2026-12-02",
+      "eventTime": "12月2日美国收盘",
+      "source": "Reuters / Investing.com",
+      "sourceUrl": "https://za.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-4605047",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Tech stocks lag as traders weigh AI trade, Fed path",
+        "note": "美国12月2日交易中科技股落后于大盘，标普500和纳斯达克指数结束连续三个交易日上涨。",
+        "checkedAt": "2026-12-03T22:24:48+08:00"
+      }
+    }
+  ],
+  "generatedAt": "2026-12-03 22:26 北京时间"
+}

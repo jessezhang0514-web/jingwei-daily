@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-06",
+  "title": "美国就业降温、印度加息，科技监管与贸易规则继续调整",
+  "mainThemes": [
+    "美国11月非农就业小幅减少，科技股拖累美股",
+    "印度加息50个基点，OECD预计明年全球经济增长3.3%",
+    "欧盟电池护照与AI平台分成规则带来新的合规要求"
+  ],
+  "watchNext": [
+    "关注12月9日美联储决定",
+    "观察主要央行如何解读最新就业数据",
+    "关注欧洲电池护照的企业实施进展"
+  ],
+  "windowStart": "2026-12-03T22:24:48+08:00",
+  "windowEnd": "2026-12-06T21:09:45+08:00",
+  "articles": [
+    {
+      "id": "2026-12-06-01",
+      "rank": 1,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国11月非农就业减少6000人，失业率降至4%",
+      "summary": "美国劳工统计局公布，11月非农就业人数减少6000人，失业率降至4.0%。两项数据来自不同调查，不能简单理解为招聘强劲。",
+      "whyImportant": "就业放缓使美联储在控制通胀与支持就业之间的取舍更难。",
+      "publishedAt": "2026-12-04T08:30:00-05:00",
+      "eventTime": "美国11月就业数据",
+      "source": "美国劳工统计局",
+      "sourceUrl": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "The Employment Situation – November 2026",
+        "note": "美国劳工统计局公布，11月非农就业人数减少6000人，失业率降至4.0%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-02",
+      "rank": 2,
+      "region": "国际",
+      "category": "宏观",
+      "title": "OECD预计2027年全球经济增长3.3%",
+      "summary": "OECD预计全球经济增长率为2026年3.2%、2027年及2028年均为3.3%。报告指出，AI投资支撑增长，但缓冲能源冲击的条件正在减弱。",
+      "whyImportant": "这是基准预测，能源供给和科技投资仍是影响结果的主要变量。",
+      "publishedAt": "2026-12-04",
+      "eventTime": "12月4日报道",
+      "source": "OECD",
+      "sourceUrl": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "OECD Economic Outlook: Growth holds, but buffers are wearing thin",
+        "note": "OECD预计全球经济增长率为2026年3.2%、2027年及2028年均为3.3%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-03",
+      "rank": 3,
+      "region": "国际",
+      "category": "宏观",
+      "title": "印度央行加息50个基点至6%",
+      "summary": "印度央行将回购利率上调50个基点至6.0%，幅度超过市场普遍预期。行长表示通胀压力已扩散，央行保留后续应对空间。",
+      "whyImportant": "在10月通胀超过6%后，央行选择优先抑制价格压力。",
+      "publishedAt": "2026-12-04",
+      "eventTime": "12月4日报道",
+      "source": "Reuters / Investing.com",
+      "sourceUrl": "https://ca.investing.com/news/economy-news/india-surprises-with-outsized-hike-stays-hawkish-as-inflation-risks-grow-4994992",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
+        "note": "印度央行将回购利率上调50个基点至6.0%，幅度超过市场普遍预期。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-04",
+      "rank": 4,
+      "region": "中国",
+      "category": "政策",
+      "title": "美国发布在华商业风险提示，中方反驳",
+      "summary": "据美联社报道，美国发出有关在华经营风险的提示，部分外企顾问和高管表示更加谨慎。中方反驳了美方对营商环境的描述；报道并未显示外企普遍退出。",
+      "whyImportant": "政策环境和人员流动的不确定性会影响跨国企业的投资安排。",
+      "publishedAt": "2026-12-04T12:27:19Z",
+      "eventTime": "12月4日报道",
+      "source": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/china-us-business-foreign-companies-1cdfde65a713be2f74da37affd35b935",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Foreign executives' concerns grow over China as US warns of risks",
+        "note": "据美联社报道，美国发出有关在华经营风险的提示，部分外企顾问和高管表示更加谨慎。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-05",
+      "rank": 5,
+      "region": "国际",
+      "category": "市场",
+      "title": "美国科技股下跌，纳指12月4日收跌2.4%",
+      "summary": "标普500指数12月4日下跌1.5%，道指跌0.8%，纳斯达克综合指数跌2.4%。AI相关大盘股成为主要拖累。",
+      "whyImportant": "科技股权重较高，使少数大公司的波动更容易传导到股指。",
+      "publishedAt": "2026-12-04",
+      "eventTime": "12月4日美股收盘",
+      "source": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "How major US stock indexes fared Friday 12/4/2026",
+        "note": "标普500指数12月4日下跌1.5%，道指跌0.8%，纳斯达克综合指数跌2.4%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-06",
+      "rank": 6,
+      "region": "中国",
+      "category": "政策",
+      "title": "欧盟电池护照要求将增加中国供应商的合规工作",
+      "summary": "从2027年2月18日起，进入欧盟市场的电动汽车电池等指定产品须附数字护照。报道指出，护照要记录相关产品和材料信息，中国制造商需准备数据并管理访问权限。",
+      "whyImportant": "规则不按原产地豁免，会改变出口商和整车客户的数据交付要求。",
+      "publishedAt": "2026-12-05T15:00:00+08:00",
+      "eventTime": "12月5日报道",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts?pgtype=live",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+        "note": "从2027年2月18日起，进入欧盟市场的电动汽车电池等指定产品须附数字护照。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-07",
+      "rank": 7,
+      "region": "国际",
+      "category": "宏观",
+      "title": "加拿大11月就业增加2.4万人，失业率降至6.4%",
+      "summary": "加拿大统计局公布，11月就业人数增加2.4万人，失业率下降0.3个百分点至6.4%。求职人数减少，也是失业率下降的原因之一。",
+      "whyImportant": "就业人数虽回升，就业率却持平，不能只凭失业率判断劳动力市场明显转强。",
+      "publishedAt": "2026-12-04T08:30:00-05:00",
+      "eventTime": "12月4日报道",
+      "source": "Statistics Canada",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.pdf",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Labour Force Survey, November 2026",
+        "note": "加拿大统计局公布，11月就业人数增加2.4万人，失业率下降0.3个百分点至6.4%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-08",
+      "rank": 8,
+      "region": "中国",
+      "category": "芯片",
+      "title": "美国众议院委员会公开黄仁勋闭门问询记录",
+      "summary": "新增进展：美国国会委员会公开了此前闭门问询记录，提供了有关英伟达合规和管理层应答的公开材料。发布笔录本身不代表监管机构已作出违法认定。",
+      "whyImportant": "相比此前报道，公开记录让投资者和监管者可以直接核对部分问答。",
+      "publishedAt": "2026-12-05T08:45:00-08:00",
+      "eventTime": "12月5日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Jensen Huang does not recall",
+        "note": "新增进展：美国国会委员会公开了此前闭门问询记录，提供了有关英伟达合规和管理层应答的公开材料。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-09",
+      "rank": 9,
+      "region": "国际",
+      "category": "能源",
+      "title": "美国库存增加，国际油价12月4日延续跌势",
+      "summary": "新增进展：12月4日布伦特原油期货结算价报每桶91.63美元，下跌1.4%；WTI报83.15美元，下跌1.43%。路透称，美国库存增加且就业数据低于预期。",
+      "whyImportant": "供应充裕和需求担忧使油价回吐此前部分涨幅。",
+      "publishedAt": "2026-12-04T16:19:00-05:00",
+      "eventTime": "12月4日原油期货结算",
+      "source": "Reuters / Investing.com",
+      "sourceUrl": "https://ca.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4994718",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Oil falls after US employment declines, crude inventories build",
+        "note": "新增进展：12月4日布伦特原油期货结算价报每桶91.63美元，下跌1.4%；WTI报83.15美元，下跌1.43%。路透称，美国库存增加且就业数据低于预期。",
+        "checkedAt": "2026-12-06T21:11:10+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-10",
+      "rank": 10,
+      "region": "国际",
+      "category": "宏观",
+      "title": "欧元区10月零售量环比增长0.4%",
+      "summary": "欧元区10月零售量经季调环比增长0.4%，9月下降0.7%。其中非食品类零售量上升，专门商店的汽车燃料零售量下降。",
+      "whyImportant": "零售回暖抵消了部分上月跌幅，但尚未完全收复失地。",
+      "publishedAt": "2026-12-04",
+      "eventTime": "12月4日报道",
+      "source": "Eurostat",
+      "sourceUrl": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-04122026-ap",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU",
+        "note": "欧元区10月零售量经季调环比增长0.4%，9月下降0.7%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-11",
+      "rank": 11,
+      "region": "中国",
+      "category": "市场",
+      "title": "沪深300与港股周五走弱，网络安全板块逆势上涨",
+      "summary": "路透报道，12月4日中国内地与香港主要股指均走低，沪深300下跌约1.3%。部分网络安全股逆势上行。",
+      "whyImportant": "广泛下跌和局部板块走强并存，显示资金对科技行业的判断出现分化。",
+      "publishedAt": "2026-12-05",
+      "eventTime": "12月5日报道",
+      "source": "Reuters / Business Recorder",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40452177",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "China’s policy-driven rally fades; gains in cybersecurity stocks limit losses",
+        "note": "路透报道，12月4日中国内地与香港主要股指均走低，沪深300下跌约1.3%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-12",
+      "rank": 12,
+      "region": "国际",
+      "category": "政策",
+      "title": "马来西亚和新加坡重申推进共同经济特区",
+      "summary": "两国承诺继续推动共同经济特区建设。报道指出，旗舰经济蓝图延至2027年初，尚未公布最终执行安排。",
+      "whyImportant": "面对贸易规则变化，两国尝试通过跨境投资合作降低外部冲击。",
+      "publishedAt": "2026-12-05T13:43:00+08:00",
+      "eventTime": "12月5日报道",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
+        "note": "两国承诺继续推动共同经济特区建设。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-13",
+      "rank": 13,
+      "region": "国际",
+      "category": "AI",
+      "title": "YouTube拟将完全由AI生成的音乐排除在订阅分成之外",
+      "summary": "YouTube表示，向音乐人分配订阅收入时，将排除完全由AI生成的曲目。该决定不等于从平台删除所有AI音乐。",
+      "whyImportant": "举措把内容是否能上架与是否参与订阅收入分成区分开来。",
+      "publishedAt": "2026-12-05T10:51:00-08:00",
+      "eventTime": "12月5日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "note": "YouTube表示，向音乐人分配订阅收入时，将排除完全由AI生成的曲目。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-14",
+      "rank": 14,
+      "region": "中国",
+      "category": "政策",
+      "title": "中方表示将与美国国会两党开展接触",
+      "summary": "一名中国外交官表示，中方将与美国国会两党沟通。此时美国议员正推动多项涉华法案，相关讨论涉及技术出口限制。",
+      "whyImportant": "接触意向并不等于谈判已有结果，也未改变现行出口规定。",
+      "publishedAt": "2026-12-04T06:55:00+08:00",
+      "eventTime": "12月4日报道",
+      "source": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom?pgtype=live",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "China vows to engage both US parties in Congress as chip curbs loom",
+        "note": "一名中国外交官表示，中方将与美国国会两党沟通。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-15",
+      "rank": 15,
+      "region": "国际",
+      "category": "政策",
+      "title": "美国反对英国向部分流媒体观众征收电视执照费的设想",
+      "summary": "英国讨论是否将部分流媒体观众纳入为BBC供资的电视执照费。美国国务院表达反对，认为这一设想可能不利于美国公司；英国尚未作出决定。",
+      "whyImportant": "是否扩大缴费范围，会影响流媒体用户成本及公共媒体的资金来源。",
+      "publishedAt": "2026-12-05",
+      "eventTime": "12月5日报道",
+      "source": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/bbc-funding-trump-streaming-license-fee-793d0acc07f79340e61da914fcd6260a",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "The US opposes a proposal to change the way the BBC is funded in the UK. Here’s what to know",
+        "note": "英国讨论是否将部分流媒体观众纳入为BBC供资的电视执照费。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-16",
+      "rank": 16,
+      "region": "国际",
+      "category": "科技",
+      "title": "OpenAI与Anthropic呼吁加快迁移到后量子密码标准",
+      "summary": "两家公司表示，各自发现了部分密码体系的理论弱点，但目前不认为会对公众构成即时威胁。双方支持加快迁移到新的密码标准，并表示不会公开研究方法。",
+      "whyImportant": "区分理论发现与实际风险，有助于组织按计划推进防御性升级。",
+      "publishedAt": "2026-12-05T12:22:00-08:00",
+      "eventTime": "12月5日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "note": "两家公司表示，各自发现了部分密码体系的理论弱点，但目前不认为会对公众构成即时威胁。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-17",
+      "rank": 17,
+      "region": "国际",
+      "category": "科技",
+      "title": "立陶宛维尔纽斯旧纺织厂科技园启用首批楼宇",
+      "summary": "Tech Zity Vilnius已在旧纺织厂启用首批两栋建筑。项目旨在为当地增长中的科技企业提供更多办公空间，其更大规模目标仍待后续建设。",
+      "whyImportant": "旧工业空间再利用，为当地科技企业扩张提供了一个具体选项。",
+      "publishedAt": "2026-12-04T00:50:00-08:00",
+      "eventTime": "12月4日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+        "note": "Tech Zity Vilnius已在旧纺织厂启用首批两栋建筑。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-18",
+      "rank": 18,
+      "region": "国际",
+      "category": "科技",
+      "title": "Pebble为按键录音戒指加入插件支持",
+      "summary": "Pebble的Index 01戒指通过按键触发录音。报道显示，插件为戒指接入助手等第三方工具提供了新的途径。",
+      "whyImportant": "主动录音而非持续监听，是可穿戴AI设备的一种不同设计取向。",
+      "publishedAt": "2026-12-05T08:15:00-08:00",
+      "eventTime": "12月5日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+        "note": "Pebble的Index 01戒指通过按键触发录音。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-19",
+      "rank": 19,
+      "region": "国际",
+      "category": "科技",
+      "title": "废塑料改性沥青在实验室测试中显示潜力",
+      "summary": "研究比较两种回收塑料混合改性沥青的性能。部分试样指标达到研究引用的技术要求，但道路长期耐久性和全生命周期成本尚待验证。",
+      "whyImportant": "实验提供了废塑料利用的候选方案，不能直接外推到大规模铺路。",
+      "publishedAt": "2026-12-05",
+      "eventTime": "12月5日报道",
+      "source": "Scientific Reports",
+      "sourceUrl": "https://www.nature.com/articles/s41598-026-83673-2_reference.pdf",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Recycling plastic waste into high-performance asphalt through hybrid modification",
+        "note": "研究比较两种回收塑料混合改性沥青的性能。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    },
+    {
+      "id": "2026-12-06-20",
+      "rank": 20,
+      "region": "国际",
+      "category": "科技",
+      "title": "美国研究发现高温与严重施工伤害报告较多相关",
+      "summary": "研究匹配美国建筑业伤害报告和气象观测，发现当日最高气温每升高5摄氏度，严重伤害报告的比值约高7%。这是一项观察研究，不能单凭结果认定因果关系。",
+      "whyImportant": "研究提示施工安全管理需把酷热与工伤风险一并考虑。",
+      "publishedAt": "2026-12-05",
+      "eventTime": "12月5日报道",
+      "source": "Scientific Reports",
+      "sourceUrl": "https://www.nature.com/articles/s41598-026-83778-8_reference.pdf",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "evidence": {
+        "title": "Ambient heat and severe construction injuries in the United States",
+        "note": "研究匹配美国建筑业伤害报告和气象观测，发现当日最高气温每升高5摄氏度，严重伤害报告的比值约高7%。",
+        "checkedAt": "2026-12-06T21:09:45+08:00"
+      }
+    }
+  ],
+  "linksCheckedBy": "browser",
+  "linksCheckedAt": "2026-12-06T21:11:10+08:00",
+  "generatedAt": "2026-12-06 21:11 北京时间"
+}

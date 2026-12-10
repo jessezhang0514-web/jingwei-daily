@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-10",
+  "windowStart": "2026-12-06T21:09:45+08:00",
+  "windowEnd": "2026-12-10T09:22:23+08:00",
+  "title": "美联储加息，中国出口走强，欧洲收紧云计算监管",
+  "mainThemes": [
+    "美联储、加拿大和新西兰加息，澳大利亚暂按兵不动。",
+    "中国11月外贸强劲，消费端价格涨幅仍低；2027年政策强调内需和就业。",
+    "欧盟将两家美国云服务纳入守门人监管，同时推动关键供应链多元化。"
+  ],
+  "watchNext": [
+    "北京时间12月10日15:30，瑞士央行公布利率决定。",
+    "北京时间12月10日21:30，美国公布11月CPI。",
+    "北京时间12月11日15:00，英国公布10月GDP初步估计。"
+  ],
+  "articles": [
+    {
+      "id": "2026-12-10-01",
+      "rank": 1,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美联储加息25个基点，利率区间升至4.00%–4.25%",
+      "summary": "美联储12月9日上调联邦基金利率目标区间25个基点。声明指出，经济活动保持较强增速，但通胀仍偏高。",
+      "whyImportant": "美元融资成本上升，后续利率路径取决于通胀和就业数据。",
+      "eventTime": "12月9日决议",
+      "source": "美联储",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "secondaryUrl": "https://apnews.com/article/a09eea90e676ed70409214d111648347",
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T14:00:00-05:00",
+      "evidence": {
+        "title": "Federal Reserve issues FOMC statement",
+        "note": "美联储12月9日上调联邦基金利率目标区间25个基点。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-02",
+      "rank": 2,
+      "region": "中国",
+      "category": "宏观",
+      "title": "中国11月出口同比增30.2%，前11个月贸易顺差达1.16万亿美元",
+      "summary": "中国11月以美元计价的出口同比增长30.2%，进口同比增长41.8%。前11个月累计贸易顺差为1.16万亿美元，接近上年全年水平。",
+      "whyImportant": "外贸仍有韧性，但顺差扩大可能加剧与主要贸易伙伴的摩擦。",
+      "eventTime": "11月贸易数据，12月8日公布",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record?module=latest&pgtype=homepage",
+      "secondaryUrl": "https://ca.investing.com/news/stock-market-news/chinas-trade-surplus-hits-record-116-trillion-as-ai-demand-powers-exports-5000685",
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-08T10:45:00+08:00",
+      "evidence": {
+        "title": "China sees exports jump and imports surge in November as trade surplus nears record",
+        "note": "中国11月以美元计价的出口同比增长30.2%，进口同比增长41.8%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-03",
+      "rank": 3,
+      "region": "国际",
+      "category": "政策",
+      "title": "欧盟认定AWS与微软Azure为首批云计算“守门人”",
+      "summary": "欧盟委员会在《数字市场法》下首次把云计算服务列为守门人业务，涉及亚马逊AWS及微软Azure。两家公司须在六个月内满足相关义务。",
+      "whyImportant": "云市场的竞争规则将影响客户换服务商的成本，也可能改变云厂商的商业条款。",
+      "eventTime": "12月8日正式认定",
+      "source": "欧盟委员会",
+      "sourceUrl": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en?prefLang=bg",
+      "secondaryUrl": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750",
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-08",
+      "evidence": {
+        "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+        "note": "欧盟委员会在《数字市场法》下首次把云计算服务列为守门人业务，涉及亚马逊AWS及微软Azure。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-04",
+      "rank": 4,
+      "region": "中国",
+      "category": "政策",
+      "title": "中国部署2027年经济工作，扩大内需和稳就业列为重点",
+      "summary": "12月7日召开的政治局会议提出，明年实施更加积极的财政政策和适度宽松的货币政策。会议把扩大内需、就业优先摆在突出位置，并强调稳定房地产市场。",
+      "whyImportant": "会议确定了政策方向，具体力度仍要看后续财政安排和落地措施。",
+      "eventTime": "12月7日会议",
+      "source": "Investing.com",
+      "sourceUrl": "https://uk.investing.com/news/stock-market-news/chinas-politburo-vows-more-proactive-fiscal-monetary-policies-for-2027-5021488",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-07T07:08:00+00:00",
+      "evidence": {
+        "title": "China’s Politburo vows more proactive fiscal, monetary policies for 2027",
+        "note": "12月7日召开的政治局会议提出，明年实施更加积极的财政政策和适度宽松的货币政策。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-05",
+      "rank": 5,
+      "region": "国际",
+      "category": "政策",
+      "title": "欧盟推出供应链多元化方案，拟加强贸易防御工具",
+      "summary": "欧盟委员会提出通过拓宽贸易伙伴、扶持战略行业等方式降低供应链对单一来源的依赖。方案还提出加强贸易防御工具，关键原材料是重点之一。",
+      "whyImportant": "欧洲电动车、清洁能源和高科技产业的原料采购与投资布局可能随之调整。",
+      "eventTime": "12月9日提出方案",
+      "source": "欧盟委员会",
+      "sourceUrl": "https://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en?prefLang=ga",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09",
+      "evidence": {
+        "title": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
+        "note": "欧盟委员会提出通过拓宽贸易伙伴、扶持战略行业等方式降低供应链对单一来源的依赖。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-06",
+      "rank": 6,
+      "region": "中国",
+      "category": "宏观",
+      "title": "中国11月CPI同比上涨0.6%，PPI涨幅回落至5.3%",
+      "summary": "11月居民消费价格同比涨幅从10月的0.7%降至0.6%。工业生产者出厂价格同比上涨5.3%，低于前一个月。",
+      "whyImportant": "居民端与工业端涨幅仍有明显差距，观察内需时两组价格应分开看。",
+      "eventTime": "11月价格数据，12月9日公布",
+      "source": "路透社",
+      "sourceUrl": "https://au.marketscreener.com/news/china-s-producer-price-inflation-eases-in-november-amid-lower-oil-prices-soft-demand-ce7850dadf8eff20",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T13:34:00+11:00",
+      "evidence": {
+        "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+        "note": "11月居民消费价格同比涨幅从10月的0.7%降至0.6%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-07",
+      "rank": 7,
+      "region": "中国",
+      "category": "芯片",
+      "title": "荷兰就美国拟进一步限制ASML设备对华销售赴美游说",
+      "summary": "荷兰贸易部长12月9日前往华盛顿，争取阻止一项可能进一步限制ASML向中国企业销售光刻设备的美国法案。这是拟议限制，并非已生效的新禁令。",
+      "whyImportant": "若法案推进，设备采购、出口许可和荷美之间的管制协调都可能受影响。",
+      "eventTime": "12月9日赴美",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/asml-match-act-netherlands-washington-china-nvidia-d0054b543e6cc7ce79021e20a7278af8",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T11:11:13Z",
+      "evidence": {
+        "title": "Dutch minister heads to Washington in last-ditch bid to halt ban on selling chip machines to China",
+        "note": "荷兰贸易部长12月9日前往华盛顿，争取阻止一项可能进一步限制ASML向中国企业销售光刻设备的美国法案。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-08",
+      "rank": 8,
+      "region": "国际",
+      "category": "宏观",
+      "title": "加拿大央行连续第二次加息，政策利率升至2.75%",
+      "summary": "加拿大央行12月9日加息25个基点至2.75%。央行称，调整后的利率应有助于应对较高能源价格向其他领域传导的风险。",
+      "whyImportant": "能源价格会通过运输和投入成本影响更广泛的通胀，央行仍在防范这一路径。",
+      "eventTime": "12月9日利率决定",
+      "source": "路透社",
+      "sourceUrl": "https://ca.marketscreener.com/news/update-1-bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-ce7850dbd88ef224",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T09:46:00-05:00",
+      "evidence": {
+        "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
+        "note": "加拿大央行12月9日加息25个基点至2.75%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-09",
+      "rank": 9,
+      "region": "国际",
+      "category": "宏观",
+      "title": "日本三季度GDP下修，折年率萎缩0.8%",
+      "summary": "日本三季度实质GDP修正为环比下降0.2%，折年率下降0.8%。个人消费较上季下降0.2%，出口走弱也拖累增长。",
+      "whyImportant": "增长下修使日本央行在评估物价压力时，也要考虑需求放缓。",
+      "eventTime": "三季度GDP修订，12月8日公布",
+      "source": "Investing.com",
+      "sourceUrl": "https://au.investing.com/news/economic-indicators/japan-q3-gdp-revised-lower-as-weak-spending-exports-weigh-4818861",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-08T11:08:00+11:00",
+      "evidence": {
+        "title": "Japan Q3 GDP revised lower as weak spending, exports weigh",
+        "note": "日本三季度实质GDP修正为环比下降0.2%，折年率下降0.8%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-10",
+      "rank": 10,
+      "region": "国际",
+      "category": "宏观",
+      "title": "澳大利亚央行维持4.85%利率，称政策仍需保持限制性",
+      "summary": "澳大利亚央行12月8日将现金利率维持在4.85%。央行称，今年以来五次加息已使政策具有限制性，但仍需抑制通胀。",
+      "whyImportant": "暂停加息不等于转向降息，家庭融资成本短期内仍受高利率约束。",
+      "eventTime": "12月8日澳大利亚利率决定",
+      "source": "路透社",
+      "sourceUrl": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-07T22:40:00-05:00",
+      "evidence": {
+        "title": "Australia’s central bank keeps policy restrictive, markets eye earlier easing",
+        "note": "澳大利亚央行12月8日将现金利率维持在4.85%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-11",
+      "rank": 11,
+      "region": "国际",
+      "category": "宏观",
+      "title": "新西兰央行把现金利率调升至3.00%",
+      "summary": "新西兰央行12月9日将官方现金利率上调25个基点至3.00%。央行同时释放信号，如果通胀压力持续，利率仍可能需要上调。",
+      "whyImportant": "这与同周澳大利亚暂缓加息形成对照，反映两国对通胀和需求的判断不同。",
+      "eventTime": "12月9日新西兰利率决定",
+      "source": "路透社",
+      "sourceUrl": "https://www.brecorder.com/news/amp/40452795",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09",
+      "evidence": {
+        "title": "New Zealand dollar firms as RBNZ flags more tightening after rate hike",
+        "note": "新西兰央行12月9日将官方现金利率上调25个基点至3.00%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-12",
+      "rank": 12,
+      "region": "国际",
+      "category": "宏观",
+      "title": "德国10月工业产出环比降2.8%，汽车生产拖累明显",
+      "summary": "经季节和日历调整，德国10月工业产出环比下降2.8%。其中，汽车业产出环比下降12.3%，扭转了9月的大幅增长。",
+      "whyImportant": "汽车生产波动会影响零部件供应商和德国制造业整体复苏。",
+      "eventTime": "10月工业产出，12月8日公布",
+      "source": "德国联邦统计局",
+      "sourceUrl": "https://www.destatis.de/EN/Press/2026/12/PE26_426_421.html",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-08",
+      "evidence": {
+        "title": "Production in October 2026: -2.8% on the previous month",
+        "note": "经季节和日历调整，德国10月工业产出环比下降2.8%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-13",
+      "rank": 13,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国11月成屋销量降至逾16年来最低速度",
+      "summary": "美国全国房地产经纪人协会称，11月成屋销量环比下降6.2%，季调后折合年率为349万套。销量同比下降14.7%。",
+      "whyImportant": "成屋交易量体现高按揭利率下的购房承受力，也关系到装修、家居等相关需求。",
+      "eventTime": "11月成屋销量，12月9日公布",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T15:01:16Z",
+      "evidence": {
+        "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years",
+        "note": "美国全国房地产经纪人协会称，11月成屋销量环比下降6.2%，季调后折合年率为349万套。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-14",
+      "rank": 14,
+      "region": "国际",
+      "category": "政策",
+      "title": "加拿大公布新对外政策，寻求减少对美国的依赖",
+      "summary": "加拿大公布名为“北极星”的对外政策框架，提出扩大与其他经济体的伙伴关系。该框架将贸易多元化和经济安全列为重点。",
+      "whyImportant": "美国仍是加拿大最重要的贸易伙伴，但新框架可能改写政府支持贸易和投资的优先顺序。",
+      "eventTime": "12月9日发布政策",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T16:30:43Z",
+      "evidence": {
+        "title": "Canada unveils new foreign policy to cut US reliance, building on Carney's Davos speech",
+        "note": "加拿大公布名为“北极星”的对外政策框架，提出扩大与其他经济体的伙伴关系。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-15",
+      "rank": 15,
+      "region": "国际",
+      "category": "AI",
+      "title": "谷歌推出企业Gemini子代理，可在Workspace中接手任务",
+      "summary": "谷歌推出名为Minis的企业办公子代理，用户可在Workspace中用指令分派任务。谷歌称，这些代理可以拥有独立的电子邮件地址和云端硬盘账号。",
+      "whyImportant": "当代理能在办公系统中实际执行任务，企业就需要明确它可以访问哪些文件，以及哪些操作必须经过人批准。",
+      "eventTime": "12月9日发布",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T06:30:00-08:00",
+      "evidence": {
+        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "note": "谷歌推出名为Minis的企业办公子代理，用户可在Workspace中用指令分派任务。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-16",
+      "rank": 16,
+      "region": "中国",
+      "category": "芯片",
+      "title": "TrendForce预计中国高带宽内存至少到2028年才可能实现规模量产",
+      "summary": "TrendForce认为，中国厂商正在开发为AI处理器配套的高带宽内存，但目前在性能和良率上仍落后于领先企业。报告预计，实现规模量产至少要等到2028年。",
+      "whyImportant": "这是研究机构的预测，不是投产承诺；良率和产量才是判断供应能否上规模的关键信号。",
+      "eventTime": "12月9日报道",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says?pgtype=live",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T18:30:00+08:00",
+      "evidence": {
+        "title": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
+        "note": "TrendForce认为，中国厂商正在开发为AI处理器配套的高带宽内存，但目前在性能和良率上仍落后于领先企业。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-17",
+      "rank": 17,
+      "region": "国际",
+      "category": "公司",
+      "title": "Rivian称与优步达成新里程碑，涉及2.5亿美元后续投资",
+      "summary": "Rivian宣布将推出Point to Point免手操作驾驶辅助功能，并称相关测试已达到与优步合作的第二个里程碑。根据近期披露，这一里程碑对应2.5亿美元投资；驾驶辅助并不等于无人驾驶。",
+      "whyImportant": "这笔资金安排把辅助驾驶研发进度与未来无人出租车合作挂钩。",
+      "eventTime": "12月9日披露",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T06:00:00-08:00",
+      "evidence": {
+        "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+        "note": "Rivian宣布将推出Point to Point免手操作驾驶辅助功能，并称相关测试已达到与优步合作的第二个里程碑。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-18",
+      "rank": 18,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国三季度非农企业劳动生产率增速上修至4.9%",
+      "summary": "美国劳工统计局将三季度非农企业劳动生产率的季调折年增速上修至4.9%。按同比计算，生产率增长2.4%。",
+      "whyImportant": "每小时产出增长能缓解部分单位用工成本压力，但单季折年值不代表长期趋势。",
+      "eventTime": "三季度修订数据，12月8日发布",
+      "source": "美国劳工统计局",
+      "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-08T08:30:00-05:00",
+      "evidence": {
+        "title": "Productivity and Costs News Release - 2026 Q03 Results",
+        "note": "美国劳工统计局将三季度非农企业劳动生产率的季调折年增速上修至4.9%。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-19",
+      "rank": 19,
+      "region": "国际",
+      "category": "AI",
+      "title": "AI搜索公司Exa融资5亿美元，估值升至70亿美元",
+      "summary": "TechCrunch报道，Exa筹得5亿美元，本轮估值达70亿美元。它为AI模型和代理提供网页搜索与检索能力。",
+      "whyImportant": "融资反映投资者对检索基础设施的兴趣，但估值不代表实际营收或盈利。",
+      "eventTime": "12月9日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09T11:11:00-08:00",
+      "evidence": {
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "note": "TechCrunch报道，Exa筹得5亿美元，本轮估值达70亿美元。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    },
+    {
+      "id": "2026-12-10-20",
+      "rank": 20,
+      "region": "国际",
+      "category": "科技",
+      "title": "NASA公布欧罗巴快船借力飞掠后的地球照片",
+      "summary": "NASA公开了欧罗巴快船上星敏感器拍摄的地球影像。飞船12月3日利用地球引力调整轨道，拍摄发生在飞掠和科学观测之后。",
+      "whyImportant": "引力助推有助于飞船抵达木星系统；此次公开的是航程影像，不是对木卫二的新发现。",
+      "eventTime": "12月3日飞掠，12月9日公布",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-09",
+      "evidence": {
+        "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+        "note": "NASA公开了欧罗巴快船上星敏感器拍摄的地球影像。",
+        "checkedAt": "2026-12-10T09:22:23+08:00"
+      }
+    }
+  ],
+  "linksCheckedBy": "browser",
+  "linksCheckedAt": "2026-12-10T09:23:20+08:00",
+  "generatedAt": "2026-12-10 09:23 北京时间"
+}

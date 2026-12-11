@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-11",
+  "windowStart": "2026-12-10T09:22:23+08:00",
+  "windowEnd": "2026-12-11T21:31:56+08:00",
+  "title": "美国通胀仍高，中国提出扩大进口，AI基建面临融资考验",
+  "mainThemes": [
+    "美国11月物价环比小降，核心通胀仍高，全球股市走弱。",
+    "中央经济工作会议提出扩大进口；中国确认参加G20，但未确认延长中美贸易休战。",
+    "AI数据中心的融资与企业代理的权限管理，成为两类不同的落地难题。"
+  ],
+  "watchNext": [
+    "关注G20峰会期间中美双方是否对贸易休战发布一致表述。",
+    "关注甲骨文12月14日美股盘后财报中的云业务和资本开支。",
+    "关注Nscale是否披露项目融资或恢复施工的安排。"
+  ],
+  "articles": [
+    {
+      "id": "2026-12-11-01",
+      "rank": 1,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国11月CPI环比下降0.1%，核心通胀同比仍为2.9%",
+      "summary": "美国11月CPI同比上涨3.7%，季调后环比下降0.1%。汽油价格环比下降8.6%，但剔除食品和能源后的核心CPI环比仍上涨0.2%。",
+      "whyImportant": "汽油下跌拉低了整体读数，但核心价格仍在上升，美联储不能只看单月总指数。",
+      "eventTime": "11月CPI，12月10日公布",
+      "source": "美国劳工统计局",
+      "sourceUrl": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf#page=1",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T08:30:00-05:00",
+      "evidence": {
+        "title": "Consumer Price Index - November 2026",
+        "note": "美国11月CPI同比上涨3.7%，季调后环比下降0.1%。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-02",
+      "rank": 2,
+      "region": "中国",
+      "category": "政策",
+      "title": "中央经济工作会议提出适度扩大进口，推动贸易更平衡",
+      "summary": "继上期政治局会议定调后，12月9日至10日的中央经济工作会议提出适度扩大进口，促进贸易平衡发展。会议继续把扩大内需列在政策重点前列。",
+      "whyImportant": "新增的进口表述值得关注，但会议通报本身并未确定具体进口规模。",
+      "eventTime": "12月9日至10日会议",
+      "source": "路透社",
+      "sourceUrl": "https://www.marketscreener.com/news/chinese-leaders-pledge-to-maintain-proper-levels-of-fiscal-deficit-and-spending-in-agenda-setting-me-ce7850dbd18dff25",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T05:30:00-05:00",
+      "evidence": {
+        "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms | MarketScreener",
+        "note": "继上期政治局会议定调后，12月9日至10日的中央经济工作会议提出适度扩大进口，促进贸易平衡发展。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-03",
+      "rank": 3,
+      "region": "中国",
+      "category": "政策",
+      "title": "中国确认习近平将出席G20峰会，未确认延长中美贸易休战",
+      "summary": "中国外交部12月11日确认习近平将赴美出席二十国集团峰会。特朗普此前称双方会延长将于1月10日到期的贸易休战，但中方未证实。",
+      "whyImportant": "应把出席峰会的正式消息与尚未得到双方确认的贸易安排分开看。",
+      "eventTime": "12月11日确认行程",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/china-xi-jinping-g20-trump-94e8982d64faf43f20c6ef1e95e9efc1",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T08:30:41Z",
+      "evidence": {
+        "title": "China says Xi Jingping will attend G20 summit next week",
+        "note": "中国外交部12月11日确认习近平将赴美出席二十国集团峰会。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-04",
+      "rank": 4,
+      "region": "国际",
+      "category": "市场",
+      "title": "标普500指数周四跌2.9%，跌势延至亚欧市场",
+      "summary": "标普500指数12月10日收跌2.9%，指数中近95%的成分股下跌。周五亚欧股市亦走弱，美联社报道时布伦特原油一度下跌约5%。",
+      "whyImportant": "下跌范围超出科技股，也波及能源市场，显示市场风险偏好普遍走弱。",
+      "eventTime": "12月10日美股收盘、12月11日亚欧交易",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T04:41:26Z",
+      "evidence": {
+        "title": "World shares tumble following a wipeout on Wall Street and Brent crude falls 5%",
+        "note": "标普500指数12月10日收跌2.9%，指数中近95%的成分股下跌。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-05",
+      "rank": 5,
+      "region": "国际",
+      "category": "宏观",
+      "title": "英国10月GDP环比持平，服务业下滑抵消其他行业增长",
+      "summary": "英国10月实质GDP环比持平，9月为增长0.2%。10月生产和建筑业分别增长0.3%和0.7%，服务业下降0.1%；截至10月的三个月GDP较前三个月增长0.6%。",
+      "whyImportant": "月度增长停滞与滚动三个月仍在扩张并不矛盾，服务业走势是下一步观察重点。",
+      "eventTime": "10月GDP，12月11日公布",
+      "source": "英国国家统计局",
+      "sourceUrl": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T07:00:00+00:00",
+      "evidence": {
+        "title": "GDP monthly estimate, UK - Office for National Statistics",
+        "note": "英国10月实质GDP环比持平，9月为增长0.2%。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-06",
+      "rank": 6,
+      "region": "中国",
+      "category": "公司",
+      "title": "中国11月乘用车出口增42.8%，前11个月汽车出口突破千万辆",
+      "summary": "中国汽车工业协会称，11月乘用车出口约89.1万辆，同比增长42.8%。前11个月全部汽车出口超过1000万辆，其中乘用车接近900万辆。",
+      "whyImportant": "这是上期整体外贸数据之外新公布的行业数据，显示汽车是出口增长的重要观察对象。",
+      "eventTime": "11月汽车出口，12月10日公布",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/china-autos-exports-evs-cars-52bd792e25ea7d39d7b95b0a1789cca5",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10",
+      "evidence": {
+        "title": "China exported a record of over 10 million vehicles so far in 2026",
+        "note": "中国汽车工业协会称，11月乘用车出口约89.1万辆，同比增长42.8%。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-07",
+      "rank": 7,
+      "region": "国际",
+      "category": "宏观",
+      "title": "瑞士央行维持政策利率在0%",
+      "summary": "瑞士央行12月10日宣布维持政策利率不变。央行称近期通胀上行部分来自能源涨价，但中期通胀压力迄今只小幅增加。",
+      "whyImportant": "瑞士没有跟随美联储收紧，显示主要央行仍按本地通胀形势调整政策。",
+      "eventTime": "12月10日利率决定",
+      "source": "瑞士央行",
+      "sourceUrl": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10",
+      "evidence": {
+        "title": "Introductory remarks, news conference",
+        "note": "瑞士央行12月10日宣布维持政策利率不变。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-08",
+      "rank": 8,
+      "region": "中国",
+      "category": "芯片",
+      "title": "黄仁勋为安全判断失误致歉，美国国会继续追问芯片流向",
+      "summary": "英伟达首席执行官黄仁勋12月10日为安全方面的判断失误致歉。美国议员继续追问先进芯片流向中国的调查，以及英伟达与新加坡客户Megaspeed的业务。",
+      "whyImportant": "审查焦点是实际流向和企业合规，与上期报道的ASML设备法案是不同事件。",
+      "eventTime": "12月10日公开回应",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T12:05:01Z",
+      "evidence": {
+        "title": "Jensen Huang's apology has not calmed bipartisan anger in Congress",
+        "note": "英伟达首席执行官黄仁勋12月10日为安全方面的判断失误致歉。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-09",
+      "rank": 9,
+      "region": "国际",
+      "category": "AI",
+      "title": "Nscale因融资问题拟暂停西弗吉尼亚州数据中心工程",
+      "summary": "Nscale表示将逐步减少Monarch项目的施工活动，处理融资问题期间预计暂时停工。报道所称的8吉瓦是项目规划规模，并非已投运容量。",
+      "whyImportant": "宣布算力规划不等于落实资本和电力；融资节奏会直接影响项目交付。",
+      "eventTime": "12月10日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T06:58:00-08:00",
+      "evidence": {
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites | TechCrunch",
+        "note": "Nscale表示将逐步减少Monarch项目的施工活动，处理融资问题期间预计暂时停工。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-10",
+      "rank": 10,
+      "region": "中国",
+      "category": "芯片",
+      "title": "华为海思智能手机芯片份额同比从3%升至6%",
+      "summary": "《南华早报》报道，海思当季智能手机芯片份额由一年前的3%升至6%，位列全球第六。报道把增长与搭载麒麟芯片的华为旗舰机出货联系起来。",
+      "whyImportant": "手机芯片份额反映消费级市场进展，不能等同于先进AI芯片产能。",
+      "eventTime": "12月10日报道",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip?module=top_story&pgtype=subsection",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T19:30:00+08:00",
+      "evidence": {
+        "title": "Huawei chip unit HiSilicon doubles smartphone market share, defying dip | South China Morning Post",
+        "note": "《南华早报》报道，海思当季智能手机芯片份额由一年前的3%升至6%，位列全球第六。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-11",
+      "rank": 11,
+      "region": "国际",
+      "category": "宏观",
+      "title": "德国11月通胀终值确认放缓至2.6%",
+      "summary": "德国11月CPI同比上涨2.6%，低于10月的2.8%，并确认此前初值。价格环比下降0.5%，能源仍是同比通胀的主要推手。",
+      "whyImportant": "整体放缓不代表能源压力消失，判断欧洲通胀仍要区分能源和其他项目。",
+      "eventTime": "11月CPI终值，12月10日公布",
+      "source": "德国联邦统计局",
+      "sourceUrl": "https://www.destatis.de/EN/Press/2026/12/PE26_429_611.html",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10",
+      "evidence": {
+        "title": "Inflation rate at +2.6% in November 2026 - German Federal Statistical Office",
+        "note": "德国11月CPI同比上涨2.6%，低于10月的2.8%，并确认此前初值。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-12",
+      "rank": 12,
+      "region": "国际",
+      "category": "政策",
+      "title": "印度总理访问加拿大，自贸谈判仍是两国关系焦点",
+      "summary": "印度总理莫迪访问加拿大，两国在此前外交关系恶化后继续修复往来。美联社报道，自由贸易协议是此行背景之一，报道未称双方已签署协议。",
+      "whyImportant": "谈判进展可能影响两国企业的市场准入，但在协议公布前不宜把访问当成谈判完成。",
+      "eventTime": "12月11日报道",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T02:27:40Z",
+      "evidence": {
+        "title": "India’s Modi visits Canada with a free trade deal in sight",
+        "note": "印度总理莫迪访问加拿大，两国在此前外交关系恶化后继续修复往来。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-13",
+      "rank": 13,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国30年期固定按揭平均利率升至7.23%",
+      "summary": "房地美数据显示，美国30年期固定按揭平均利率由前一周的7.21%升至7.23%，一年前为6.22%。这是三周来首次上升。",
+      "whyImportant": "这是本周新公布的融资数据，与上期成屋销量不同；它反映潜在买家的借贷成本。",
+      "eventTime": "截至12月10日的周度数据",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/federal-reserve-home-prices-mortgages-d59424125d18ad1aaad0fc9d27d41c09",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T17:00:51Z",
+      "evidence": {
+        "title": "US mortgage rate ticks upward, hovering close to highs for the year",
+        "note": "房地美数据显示，美国30年期固定按揭平均利率由前一周的7.21%升至7.23%，一年前为6.22%。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-14",
+      "rank": 14,
+      "region": "国际",
+      "category": "能源",
+      "title": "欧洲北海合作机制继续推进跨境海上风电",
+      "summary": "欧委会与北海地区多国能源部长讨论如何加快海上风电部署，荷兰将接替德国担任该机制联席主席。北海峰会此前提出到2050年达到300吉瓦装机，其中最多100吉瓦通过跨境项目开发。",
+      "whyImportant": "跨境项目需要电网和融资协调；这些数字是长期目标，不是本次新增装机。",
+      "eventTime": "12月10日部长会议",
+      "source": "欧盟委员会",
+      "sourceUrl": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en?prefLang=it",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10",
+      "evidence": {
+        "title": "The North Seas Energy Cooperation advance on regional offshore wind deployment - Energy",
+        "note": "欧委会与北海地区多国能源部长讨论如何加快海上风电部署，荷兰将接替德国担任该机制联席主席。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-15",
+      "rank": 15,
+      "region": "国际",
+      "category": "政策",
+      "title": "Rocket Money同意支付2750万美元，就订阅争议和解",
+      "summary": "美国个人财务应用Rocket Money同意支付2750万美元，以解决联邦贸易委员会及州方指控。争议涉及宣传节省金额和取消付费订阅的难度，和解不等于法院已就这些指控作出判决。",
+      "whyImportant": "订阅应用的营销承诺与取消流程都可能成为监管重点。",
+      "eventTime": "12月10日美国宣布和解",
+      "source": "Investing.com",
+      "sourceUrl": "https://au.investing.com/news/stock-market-news/rocket-money-to-pay-275m-to-settle-ftc-subscription-trap-case-93CH-4827901",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T09:02:00+11:00",
+      "evidence": {
+        "title": "Rocket Money to pay $27.5M to settle FTC subscription trap case By Investing.com",
+        "note": "美国个人财务应用Rocket Money同意支付2750万美元，以解决联邦贸易委员会及州方指控。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-16",
+      "rank": 16,
+      "region": "国际",
+      "category": "科技",
+      "title": "谷歌扩大YouTube广告内结账在美国的覆盖范围",
+      "summary": "谷歌更新开放商业协议UCP，在美国扩大移动端和电视端YouTube广告内的Google Pay结账功能。此前已有测试，适用的是接入协议和相关商品数据的广告。",
+      "whyImportant": "把结账移到广告端可能缩短购买路径，也让商家更在意平台如何处理订单与客户关系。",
+      "eventTime": "12月10日公布",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T09:00:00-08:00",
+      "evidence": {
+        "title": "Google updates its shopping protocol to let users buy directly from YouTube ads | TechCrunch",
+        "note": "谷歌更新开放商业协议UCP，在美国扩大移动端和电视端YouTube广告内的Google Pay结账功能。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-17",
+      "rank": 17,
+      "region": "国际",
+      "category": "AI",
+      "title": "企业AI代理安全公司Runlayer融资9000万美元",
+      "summary": "Runlayer称完成9000万美元B轮融资，估值为8.5亿美元，由Iconiq领投。公司面向企业提供AI代理权限控制和操作记录等工具。",
+      "whyImportant": "企业部署代理后，能否限制权限、追溯操作，成为实际使用中的安全要求。",
+      "eventTime": "12月10日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10T14:26:00-08:00",
+      "evidence": {
+        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman | TechCrunch",
+        "note": "Runlayer称完成9000万美元B轮融资，估值为8.5亿美元，由Iconiq领投。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-18",
+      "rank": 18,
+      "region": "国际",
+      "category": "科技",
+      "title": "美国多州公共服务网站遭网络攻击，失业救济发放受影响",
+      "summary": "美联社报道，过去一周至少17个州受到攻击影响，部分系统出现工资或失业福利发放延迟。报道同时指出，部分州此前因失去资助而暂停安全升级。",
+      "whyImportant": "公共服务依赖线上系统，防护预算和故障恢复能力直接关系到居民能否按时拿到福利。",
+      "eventTime": "12月11日报道",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/state-governments-cybersecurity-vulnerability-hacks-e8eeb570a6fc22d015c21898e498d609",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T02:04:30Z",
+      "evidence": {
+        "title": "Cyberattacks highlight vulnerability of state agencies' online systems",
+        "note": "美联社报道，过去一周至少17个州受到攻击影响，部分系统出现工资或失业福利发放延迟。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-19",
+      "rank": 19,
+      "region": "国际",
+      "category": "科技",
+      "title": "NASA展示罗曼望远镜拍摄的银河系中心新影像",
+      "summary": "NASA在12月10日的天文图解中展示罗曼望远镜首批公开影像之一。该银河系中心图像的完整版本包含约3亿颗恒星。",
+      "whyImportant": "这展示了望远镜在密集星区进行大范围成像的能力，为后续银河系巡天提供参考。",
+      "eventTime": "12月10日发布图解",
+      "source": "NASA",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10",
+      "evidence": {
+        "title": "APOD: 2026 December 10 - Toward the Galactic Center Roman - NASA Science",
+        "note": "NASA在12月10日的天文图解中展示罗曼望远镜首批公开影像之一。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    },
+    {
+      "id": "2026-12-11-20",
+      "rank": 20,
+      "region": "国际",
+      "category": "科技",
+      "title": "NASA用月面岩块分布追溯古老熔岩平原演变",
+      "summary": "NASA研究团队分析了月球正面熔岩平原的岩块分布。研究比较了不同区域的岩块丰度，为认识这些平原长期经历的地质过程提供线索。",
+      "whyImportant": "地表岩块分布是理解月面演变的补充证据，但并不直接给出每处地貌的形成时间。",
+      "eventTime": "12月10日公布研究",
+      "source": "NASA",
+      "sourceUrl": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-10",
+      "evidence": {
+        "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find - NASA Science",
+        "note": "NASA研究团队分析了月球正面熔岩平原的岩块分布。",
+        "checkedAt": "2026-12-11T21:31:56+08:00"
+      }
+    }
+  ],
+  "linksCheckedBy": "browser",
+  "linksCheckedAt": "2026-12-11T21:31:56+08:00",
+  "generatedAt": "2026-12-11 21:32 北京时间"
+}

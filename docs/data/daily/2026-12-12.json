@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-12",
+  "windowStart": "2026-12-11T21:31:56+08:00",
+  "windowEnd": "2026-12-12T20:54:08+08:00",
+  "title": "美股止跌、华为展望AI芯片增长，美国启动电池进口调查",
+  "mainThemes": [
+    "美股周五小幅企稳，纽约联储公布储备管理购债安排。",
+    "华为预计昇腾出货量显著扩大，美国启动电池与储能进口调查。",
+    "AI基础设施面临散热、噪音和安全治理挑战；多边融资出现新进展。"
+  ],
+  "watchNext": [
+    "关注即将举行的G20峰会经贸议题及中美贸易磋商。",
+    "关注12月14日纽约联储新一轮储备管理购债启动。",
+    "关注12月14日美国股市盘后甲骨文财报及资本开支披露。"
+  ],
+  "articles": [
+    {
+      "id": "2026-12-12-01",
+      "rank": 1,
+      "region": "国际",
+      "category": "市场",
+      "title": "美股周五止跌，纳斯达克指数反弹1.1%",
+      "summary": "12月11日美股收盘，标普500指数上涨0.3%至7066.17点，纳斯达克指数上涨1.1%至23587.96点，道琼斯指数下跌0.3%。前一交易日标普500指数曾下跌2.9%。",
+      "whyImportant": "这是上期大跌后的新收盘数据，反弹尚不足以收复前一日失地。",
+      "eventTime": "12月11日美股收盘",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11",
+      "evidence": {
+        "title": "How major US stock indexes fared Friday 12/11/2026",
+        "note": "12月11日美股收盘，标普500指数上涨0.3%至7066.17点，纳斯达克指数上涨1.1%至23587.96点，道琼斯指数下跌0.3%。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-02",
+      "rank": 2,
+      "region": "中国",
+      "category": "芯片",
+      "title": "华为预计昇腾AI芯片未来五年出货量增长十倍",
+      "summary": "据《南华早报》，华为预计2026年昇腾芯片出货量超过100万颗，并预期未来五年出货规模达到现在的约十倍。公司预计今年营收超过1万亿元人民币。",
+      "whyImportant": "这是企业预测而非已落实的产量，后续需看制造能力、供货和实际订单。",
+      "eventTime": "12月12日报道",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls?pgtype=topic",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-12T15:19:00+08:00",
+      "evidence": {
+        "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls | South China Morning Post",
+        "note": "据《南华早报》，华为预计2026年昇腾芯片出货量超过100万颗，并预期未来五年出货规模达到现在的约十倍。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-03",
+      "rank": 3,
+      "region": "国际",
+      "category": "宏观",
+      "title": "纽约联储将重启储备管理购债，计划买入100亿美元短期美债",
+      "summary": "纽约联储12月11日公布新的操作安排，计划在12月14日至明年1月14日期间买入约100亿美元短期国债，同时开展约124亿美元的再投资购债。",
+      "whyImportant": "储备管理购债着眼于维持金融体系流动性，不宜直接视为降息或改变利率立场。",
+      "eventTime": "12月11日公布操作安排",
+      "source": "路透社",
+      "sourceUrl": "https://www.investing.com/news/economy-news/ny-fed-to-restart-reserve-management-purchases-5082624",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T15:51:00-05:00",
+      "evidence": {
+        "title": "NY Fed to restart reserve management purchases By Reuters",
+        "note": "纽约联储12月11日公布新的操作安排，计划在12月14日至明年1月14日期间买入约100亿美元短期国债，同时开展约124亿美元的再投资购债。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-04",
+      "rank": 4,
+      "region": "中国",
+      "category": "政策",
+      "title": "美国启动对进口电池和储能系统的国家安全调查",
+      "summary": "美国商务部12月11日宣布启动232条款调查，涉及进口电池、储能系统及电芯、正负极、电解液等零部件。调查涵盖电网、电动车等用途，尚未宣布新的关税税率。",
+      "whyImportant": "中国在全球电池制造中占重要份额，调查结果可能影响相关出口和海外设厂决策。",
+      "eventTime": "12月11日启动调查",
+      "source": "路透社",
+      "sourceUrl": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T17:30:00-05:00",
+      "evidence": {
+        "title": "US opens tariff probes into imported batteries, storage systems By Reuters",
+        "note": "美国商务部12月11日宣布启动232条款调查，涉及进口电池、储能系统及电芯、正负极、电解液等零部件。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-05",
+      "rank": 5,
+      "region": "国际",
+      "category": "政策",
+      "title": "美国参议院通过临时拨款法案，送交总统签署",
+      "summary": "美国参议院12月11日通过临时政府拨款法案，拟为大部分联邦机构提供资金至2027年3月19日。法案送交总统签署，以避免当晚的资金期限到期后停摆。",
+      "whyImportant": "短期停摆风险有望缓解，但全年财政预算的争议仍待解决。",
+      "eventTime": "12月11日参议院表决",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T17:02:21Z",
+      "evidence": {
+        "title": "Senate passes stopgap bill to keep government open",
+        "note": "美国参议院12月11日通过临时政府拨款法案，拟为大部分联邦机构提供资金至2027年3月19日。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-06",
+      "rank": 6,
+      "region": "中国",
+      "category": "宏观",
+      "title": "马来西亚东海岸铁路首期523公里线路启用",
+      "summary": "马来西亚12月12日举行东海岸铁路启用活动。这一中马合作项目规划全长665公里，首期开通523公里，其余区段预计2028年1月启用。",
+      "whyImportant": "铁路是区域运输和跨境基建合作的一项新进展，运营效率与客货需求需在开通后观察。",
+      "eventTime": "12月12日首期启用",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/malaysia-china-rail-bri-us-2fa63e4a46bb98f06f5de2be19dc7763",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-12T09:02:29Z",
+      "evidence": {
+        "title": "Malaysia opens a major Beijing-backed rail link after price negotiations allowed its completion",
+        "note": "马来西亚12月12日举行东海岸铁路启用活动。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-07",
+      "rank": 7,
+      "region": "国际",
+      "category": "政策",
+      "title": "美国发布网络安全备忘录，要求审查联邦民用机构系统",
+      "summary": "特朗普12月11日要求全面审查联邦民用机构网络安全，并要求部分接受联邦资助的州遵循基本安全规范。备忘录还要求利用AI加强防护并更新老旧技术。",
+      "whyImportant": "这是上期多州公共系统遭攻击后的正式政策进展，落实仍取决于具体规则和预算。",
+      "eventTime": "12月11日发布备忘录",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T21:56:28Z",
+      "evidence": {
+        "title": "Trump order targets AI-driven cyber threats with new security measures",
+        "note": "特朗普12月11日要求全面审查联邦民用机构网络安全，并要求部分接受联邦资助的州遵循基本安全规范。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-08",
+      "rank": 8,
+      "region": "中国",
+      "category": "AI",
+      "title": "蚂蚁集团计划加大香港前沿AI投资",
+      "summary": "蚂蚁集团董事长井贤栋12月12日在香港机器人赛事决赛上表示，将深化在当地的AI基础研究和应用。该赛事由蚂蚁与五所中国高校共同发起。",
+      "whyImportant": "加强研究与应用投入有助于香港连接金融科技和机器人产业，但具体投资金额尚未公布。",
+      "eventTime": "12月12日公开发言",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge?pgtype=topic",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-12T17:22:00+08:00",
+      "evidence": {
+        "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge | South China Morning Post",
+        "note": "蚂蚁集团董事长井贤栋12月12日在香港机器人赛事决赛上表示，将深化在当地的AI基础研究和应用。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-09",
+      "rank": 9,
+      "region": "国际",
+      "category": "政策",
+      "title": "委内瑞拉通过28.7亿美元过桥贷款清偿美洲开发银行欠款",
+      "summary": "路透社援引美国财政部官员称，委内瑞拉12月11日借助28.7亿美元过桥贷款结清对美洲开发银行的逾期债务。银行随后发放同额贷款，主要用于偿还过桥融资。",
+      "whyImportant": "清偿欠款移除了该国重新获得多边开发融资的一项障碍，并不代表全部主权债务已经解决。",
+      "eventTime": "12月11日清偿",
+      "source": "路透社",
+      "sourceUrl": "https://www.investing.com/news/economy-news/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan-5082868",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T17:41:00-05:00",
+      "evidence": {
+        "title": "Venezuela clears IDB arrears with US Treasury bridge loan By Reuters",
+        "note": "路透社援引美国财政部官员称，委内瑞拉12月11日借助28.7亿美元过桥贷款结清对美洲开发银行的逾期债务。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-10",
+      "rank": 10,
+      "region": "国际",
+      "category": "AI",
+      "title": "数据中心冷却企业Karman融资3.2亿美元",
+      "summary": "Karman Industries称完成3.2亿美元融资，投后估值16亿美元。该公司利用高速涡轮机械技术开发面向数据中心的热管理系统，声称其方案能减少空间和能源消耗。",
+      "whyImportant": "高密度服务器的散热与供电成本日益重要，厂商声称的节能效果仍需实际运营验证。",
+      "eventTime": "12月11日公布融资",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T08:10:00-08:00",
+      "evidence": {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers | TechCrunch",
+        "note": "Karman Industries称完成3.2亿美元融资，投后估值16亿美元。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-11",
+      "rank": 11,
+      "region": "中国",
+      "category": "宏观",
+      "title": "香港拟投入547亿港元升级供水管网",
+      "summary": "香港有关部门提出投资约547亿港元，在十年内修复约570公里高风险供水管道。方案设定五年内将管道爆裂及严重漏水最多减少30%的目标。",
+      "whyImportant": "老旧供水设施更新关系居民供水稳定和公共工程支出，目前仍是拟议方案。",
+      "eventTime": "12月11日报道",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains?pgtype=topic",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T22:56:00+08:00",
+      "evidence": {
+        "title": "Hong Kong’s proposed HK$54.7b water network upgrade to fix 570km of ageing mains | South China Morning Post",
+        "note": "香港有关部门提出投资约547亿港元，在十年内修复约570公里高风险供水管道。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-12",
+      "rank": 12,
+      "region": "国际",
+      "category": "政策",
+      "title": "欧盟财长认定保加利亚未有效纠正超额财政赤字",
+      "summary": "欧盟财长12月11日认定保加利亚未采取足够行动落实纠正财政赤字要求。这为欧委会提出针对财政规则违规的罚款打开程序空间，尚非已作出的罚款。",
+      "whyImportant": "财政规则能否执行关系欧元区财政纪律以及投资者对成员国债务风险的判断。",
+      "eventTime": "12月11日决定",
+      "source": "路透社",
+      "sourceUrl": "https://www.marketscreener.com/news/eu-ministers-back-censure-of-bulgaria-over-deficit-to-clear-way-for-first-eu-fine-ce7850d8d08bf52c",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T09:21:00-05:00",
+      "evidence": {
+        "title": "EU ministers back censure of Bulgaria over deficit to clear way for first EU fine | MarketScreener",
+        "note": "欧盟财长12月11日认定保加利亚未采取足够行动落实纠正财政赤字要求。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-13",
+      "rank": 13,
+      "region": "国际",
+      "category": "公司",
+      "title": "美国国际开发金融公司批准37亿美元新增投资",
+      "summary": "美国国际开发金融公司董事会12月11日批准37亿美元新增投资，包括乌克兰、拉丁美洲和乌兹别克斯坦项目。机构称2026年批准项目金额累计超过150亿美元。",
+      "whyImportant": "这反映美国以开发金融工具支持海外项目和经济安全目标，但获批金额不等于已经全部拨付。",
+      "eventTime": "12月11日审批",
+      "source": "路透社",
+      "sourceUrl": "https://uk.marketscreener.com/news/us-international-development-finance-corp-okays-3-7-billion-in-new-investments-ce7850d9db89f724",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "evidence": {
+        "title": "US International Development Finance Corp okays $3.7 billion in new investments | MarketScreener UK",
+        "note": "美国国际开发金融公司董事会12月11日批准37亿美元新增投资，包括乌克兰、拉丁美洲和乌兹别克斯坦项目。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-14",
+      "rank": 14,
+      "region": "国际",
+      "category": "科技",
+      "title": "德勤称美国业务员工薪酬相关个人信息受网络事件影响",
+      "summary": "德勤12月11日确认其美国业务发生网络安全事件，涉及员工薪酬记录关联的个人信息。公司称未影响客户及客户系统。",
+      "whyImportant": "企业内部人事数据同样敏感；实际受影响范围仍有待公司进一步披露。",
+      "eventTime": "12月11日公司确认",
+      "source": "路透社",
+      "sourceUrl": "https://uk.marketscreener.com/news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-ce7850d9d889f421",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T20:04:00Z",
+      "evidence": {
+        "title": "Deloitte says US employee payroll data affected by cybersecurity incident | MarketScreener UK",
+        "note": "德勤12月11日确认其美国业务发生网络安全事件，涉及员工薪酬记录关联的个人信息。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-15",
+      "rank": 15,
+      "region": "国际",
+      "category": "能源",
+      "title": "SpaceX拟为密西西比州数据中心供电设施建隔音墙",
+      "summary": "据TechCrunch报道，SpaceX计划在为Colossus数据中心供电的南黑文电厂周围修建约19.5米高的墙体。当地市长称目的是降低噪音，预计明年1月底投入使用。",
+      "whyImportant": "AI算力建设的外部成本不仅是电力消耗，也包括周边社区环境和土地使用。",
+      "eventTime": "12月11日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T12:57:00-08:00",
+      "evidence": {
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints? | TechCrunch",
+        "note": "据TechCrunch报道，SpaceX计划在为Colossus数据中心供电的南黑文电厂周围修建约19.5米高的墙体。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-16",
+      "rank": 16,
+      "region": "国际",
+      "category": "宏观",
+      "title": "IMF完成埃及两项贷款计划最终审查，开放约23亿美元资金",
+      "summary": "国际货币基金组织12月11日宣布完成两项贷款计划最终审查，允许埃及提取约23亿美元，其中两项安排分别约15亿和8亿美元。两项计划累计资金约95亿美元。",
+      "whyImportant": "外部资金有助于缓解国际收支压力，但债务偿付及改革执行仍是后续重点。",
+      "eventTime": "12月11日IMF决定",
+      "source": "路透社",
+      "sourceUrl": "https://uk.marketscreener.com/news/egypt-gains-access-to-2-3-billion-after-imf-completes-final-reviews-ce7850d9db88f72d",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-12T00:10:00Z",
+      "evidence": {
+        "title": "Egypt gains access to $2.3 billion after IMF completes final reviews | MarketScreener UK",
+        "note": "国际货币基金组织12月11日宣布完成两项贷款计划最终审查，允许埃及提取约23亿美元，其中两项安排分别约15亿和8亿美元。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-17",
+      "rank": 17,
+      "region": "国际",
+      "category": "科技",
+      "title": "Zoox联合创始人展示新型餐饮配送机器人Roobot",
+      "summary": "前Zoox联合创始人创立的Hyprlabs公开展示Roobot机器人，计划为餐厅提供自动配送服务。公司提出向餐厅收取10%平台费、消费者不额外支付配送费的模式。",
+      "whyImportant": "配送机器人能否持续运营取决于设备维护、配送密度和单笔订单成本，而不只是硬件展示。",
+      "eventTime": "12月11日报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11T16:11:00-08:00",
+      "evidence": {
+        "title": "Zoox co-founder's newest project is a shape-shifting delivery robot | TechCrunch",
+        "note": "前Zoox联合创始人创立的Hyprlabs公开展示Roobot机器人，计划为餐厅提供自动配送服务。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-18",
+      "rank": 18,
+      "region": "国际",
+      "category": "宏观",
+      "title": "IMF批准向巴基斯坦拨付约12亿美元",
+      "summary": "国际货币基金组织12月11日完成两项贷款计划审查，批准约12亿美元拨款。IMF同时提醒地缘冲突、能源价格波动与全球融资收紧仍可能影响其经济。",
+      "whyImportant": "资金可协助维持宏观稳定，但无法消除能源进口成本与外部融资风险。",
+      "eventTime": "12月11日批准",
+      "source": "路透社",
+      "sourceUrl": "https://uk.marketscreener.com/news/imf-clears-1-2-billion-for-pakistan-ce7850d9db8bf725",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-12T00:58:00Z",
+      "evidence": {
+        "title": "IMF clears $1.2 billion for Pakistan | MarketScreener UK",
+        "note": "国际货币基金组织12月11日完成两项贷款计划审查，批准约12亿美元拨款。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-19",
+      "rank": 19,
+      "region": "国际",
+      "category": "科技",
+      "title": "小行星贝努样本发现与细胞能量代谢相关的三磷酸结构",
+      "summary": "NASA介绍日本研究团队12月11日发表的新研究，在OSIRIS-REx带回的小行星贝努样本中发现三磷酸结构。该结构是地球细胞储能分子ATP的重要组成部分。",
+      "whyImportant": "研究为理解生命所需化学物质的宇宙来源提供证据，但并未发现外星生命。",
+      "eventTime": "12月11日论文及新闻发布",
+      "source": "NASA",
+      "sourceUrl": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11",
+      "evidence": {
+        "title": "NASA’s Asteroid Bennu Sample Yields Phosphorous Critical for Life - NASA Science",
+        "note": "NASA介绍日本研究团队12月11日发表的新研究，在OSIRIS-REx带回的小行星贝努样本中发现三磷酸结构。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    },
+    {
+      "id": "2026-12-12-20",
+      "rank": 20,
+      "region": "国际",
+      "category": "科技",
+      "title": "国际空间站开展微重力肌肉耐力及干细胞研究",
+      "summary": "NASA介绍空间站本周末班次的研究以肌肉健康、干细胞与生物污染为重点。宇航员进行了肌肉耐力测试，监测微重力环境下的身体响应。",
+      "whyImportant": "这些研究有助于完善长期载人航天的健康监测，距离地面临床应用仍有研究过程。",
+      "eventTime": "12月11日研究进展",
+      "source": "NASA",
+      "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-11",
+      "evidence": {
+        "title": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health - NASA",
+        "note": "NASA介绍空间站本周末班次的研究以肌肉健康、干细胞与生物污染为重点。",
+        "checkedAt": "2026-12-12T20:54:08+08:00"
+      }
+    }
+  ],
+  "linksCheckedBy": "browser",
+  "linksCheckedAt": "2026-12-12T20:54:08+08:00",
+  "generatedAt": "2026-12-12 20:54 北京时间"
+}

@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-16",
+  "windowStart": "2026-12-15T09:02:44+08:00",
+  "windowEnd": "2026-12-16T09:01:29+08:00",
+  "title": "中国零售增长偏弱，美国批发通胀仍高，欧盟放行特斯拉辅助驾驶",
+  "mainThemes": [
+    "中国消费小幅增长、投资继续承压；中美元首在G20闭幕之际举行双边晚餐。",
+    "美国生产者价格环比回落、同比仍高，美股和原油走弱。",
+    "欧盟放行特斯拉辅助驾驶，欧洲航天局推进载人运输准备，AI跨国监管仍有分歧。"
+  ],
+  "watchNext": [
+    "关注美国11月零售销售及主要经济体12月采购经理指数初值。",
+    "关注中美会晤后双方发布的正式信息。",
+    "关注英国央行与欧洲央行本周利率决定。"
+  ],
+  "articles": [
+    {
+      "id": "2026-12-16-01",
+      "rank": 1,
+      "region": "中国",
+      "category": "宏观",
+      "title": "中国11月零售额同比仅增0.5%，前11个月固定资产投资降8.9%",
+      "summary": "中国国家统计局12月15日公布，11月社会消费品零售总额同比增长0.5%，略高于10月的0.4%。1至11月固定资产投资同比下降8.9%。",
+      "whyImportant": "消费小幅改善和投资收缩并存，内需尚未出现全面复苏的迹象。",
+      "eventTime": "11月及1至11月数据",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/economy/economic-indicators/article/3378081/chinas-retail-sales-edge-05-november-economy-shows-continued-signs-strain",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T10:00:00+08:00",
+      "evidence": {
+        "title": "China’s retail sales edge up 0.5% in November as economy shows continued signs of strain | South China Morning Post",
+        "note": "中国国家统计局12月15日公布，11月社会消费品零售总额同比增长0.5%，略高于10月的0.4%。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-02",
+      "rank": 2,
+      "region": "国际",
+      "category": "宏观",
+      "title": "美国11月生产者价格环比降0.1%，同比仍升5.7%",
+      "summary": "美国劳工统计局公布，经季节调整的11月最终需求生产者价格指数环比下降0.1%，其中能源价格环比下降6.8%。整体指数同比仍上涨5.7%。",
+      "whyImportant": "能源价格拖低了当月读数，但同比涨幅仍高，不能仅凭一个月判断价格压力已经解除。",
+      "eventTime": "美国11月PPI，12月15日公布",
+      "source": "美国劳工统计局",
+      "sourceUrl": "https://www.bls.gov/news.release/ppi.htm",
+      "secondaryUrl": "https://apnews.com/article/producer-prices-inflation-economy-10e4144b7cafa0c7118e7bed8a536383",
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T08:30:00-05:00",
+      "evidence": {
+        "title": "Producer Price Index News Release - 2026 M11 Results",
+        "note": "美国劳工统计局公布，经季节调整的11月最终需求生产者价格指数环比下降0.1%，其中能源价格环比下降6.8%。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-03",
+      "rank": 3,
+      "region": "中国",
+      "category": "政策",
+      "title": "中美元首在迈阿密G20闭幕之际举行双边晚餐",
+      "summary": "美联社现场报道，特朗普在会场入口迎接习近平，两人随后进入会场举行双边晚餐。这是上期所述开幕表态后的面对面会晤；现场报道未给出贸易协议细节。",
+      "whyImportant": "两国贸易休战的后续仍取决于正式公布的安排，不能把会面本身当成达成协议。",
+      "eventTime": "美国当地12月15日晚，跨北京时间12月16日",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/f8d79142d5e13539b1661991a771e148",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "The Latest: Trump meets China's Xi over private dinner in his final scheduled event of the G20 | AP News",
+        "note": "美联社现场报道，特朗普在会场入口迎接习近平，两人随后进入会场举行双边晚餐。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-04",
+      "rank": 4,
+      "region": "中国",
+      "category": "芯片",
+      "title": "路透：英伟达暂停向中国客户交付多款原可合规出口的AI芯片",
+      "summary": "路透社12月15日援引两名知情人士称，英伟达已通知中国客户暂停交付若干按现行美国出口规则可出售的AI芯片。报道所述是公司供货调整，并非美国政府宣布新的出口禁令。",
+      "whyImportant": "如果暂停持续，中国企业采购合规芯片的可得性也会下降；目前仍需等待公司明确说明。",
+      "eventTime": "12月15日路透社披露",
+      "source": "路透社",
+      "sourceUrl": "https://uk.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T05:08:00Z",
+      "evidence": {
+        "title": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say | MarketScreener UK",
+        "note": "路透社12月15日援引两名知情人士称，英伟达已通知中国客户暂停交付若干按现行美国出口规则可出售的AI芯片。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-05",
+      "rank": 5,
+      "region": "国际",
+      "category": "市场",
+      "title": "标普500跌1.3%，大型科技股再度拖累美股",
+      "summary": "12月15日美股收盘，标普500指数跌1.3%，道指跌1.6%，纳斯达克综合指数跌0.9%。英伟达、苹果和微软走弱，甲骨文则逆势上涨。",
+      "whyImportant": "同属科技板块的股票走向不同，投资者在重新区分有业绩支撑的增长和更依赖预期的估值。",
+      "eventTime": "12月15日美国收盘",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "How major US stock indexes fared Tuesday 12/15/2026 | AP News",
+        "note": "12月15日美股收盘，标普500指数跌1.3%，道指跌1.6%，纳斯达克综合指数跌0.9%。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-06",
+      "rank": 6,
+      "region": "国际",
+      "category": "科技",
+      "title": "欧盟批准特斯拉辅助驾驶系统在全区使用",
+      "summary": "荷兰车辆管理局称，欧盟委员会在成员国委员会表决后批准Tesla Assisted Driving系统在全区使用。该系统仍是驾驶辅助，驾驶员须保持注意并承担驾驶责任。",
+      "whyImportant": "原先逐国适用的审批范围扩大，但不等于无人驾驶获准，也不代表车辆当天就能使用新功能。",
+      "eventTime": "12月15日欧盟批准",
+      "source": "荷兰车辆管理局",
+      "sourceUrl": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+      "secondaryUrl": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "RDW explanation of European type approval for Tesla Assisted Driving (TAD) | RDW",
+        "note": "荷兰车辆管理局称，欧盟委员会在成员国委员会表决后批准Tesla Assisted Driving系统在全区使用。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-07",
+      "rank": 7,
+      "region": "国际",
+      "category": "AI",
+      "title": "特朗普对有限AI安全磋商持开放态度，反对广泛全球监管",
+      "summary": "特朗普在G20第二天表示，可以讨论建立有限的跨国人工智能安全约束，但反对一套覆盖整个行业的全球监管制度。意大利总理梅洛尼等领导人则主张建立共同、可核查的承诺。",
+      "whyImportant": "分歧集中在由谁设规则、规则是否具备约束力；峰会发言不等于已制定国际标准。",
+      "eventTime": "12月15日G20讨论",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T05:01:53Z",
+      "evidence": {
+        "title": "Trump expands Armenia-Azerbaijan peace push at G20 | AP News",
+        "note": "特朗普在G20第二天表示，可以讨论建立有限的跨国人工智能安全约束，但反对一套覆盖整个行业的全球监管制度。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-08",
+      "rank": 8,
+      "region": "国际",
+      "category": "能源",
+      "title": "需求担忧压过运输风险，国际油价创四个月收盘低位",
+      "summary": "路透社称，12月15日布伦特和美国WTI原油期货均下跌约2%，收在8月初以来最低水平。虽然中东仍有运输中断风险，但当天市场更担心需求前景和供应增长。",
+      "whyImportant": "油价当日走势显示，交易者对供需面的担忧暂时压过了运输风险。",
+      "eventTime": "12月15日原油期货收盘",
+      "source": "路透社",
+      "sourceUrl": "https://www.marketscreener.com/news/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats-ce7850dfda88f52c",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats | MarketScreener",
+        "note": "路透社称，12月15日布伦特和美国WTI原油期货均下跌约2%，收在8月初以来最低水平。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-09",
+      "rank": 9,
+      "region": "中国",
+      "category": "公司",
+      "title": "香港境外及内地母公司在港企业增至11,810家",
+      "summary": "香港行政长官李家超12月15日表示，母公司位于香港以外的在港企业数量在过去一年增长约7%，达到11,810家。该增幅高于所提年度增长目标。",
+      "whyImportant": "企业数能反映在港布局的广度，但并不等同于当年实际流入的外商投资金额。",
+      "eventTime": "12月15日香港公布",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378100/mainland-foreign-firms-hong-kong-hit-record-11810-topping-5-year-plan-goal",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T12:30:00+08:00",
+      "evidence": {
+        "title": "Mainland, foreign firms in Hong Kong hit record 11,810, topping annual growth target | South China Morning Post",
+        "note": "香港行政长官李家超12月15日表示，母公司位于香港以外的在港企业数量在过去一年增长约7%，达到11,810家。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-10",
+      "rank": 10,
+      "region": "国际",
+      "category": "宏观",
+      "title": "英国8至10月失业率降至4.7%，就业率升至75.3%",
+      "summary": "英国国家统计局估计，8至10月16岁及以上人口失业率为4.7%，较上一季度低0.3个百分点；16至64岁就业率升至75.3%。两项指标均来自劳动力调查。",
+      "whyImportant": "就业和失业指标改善，为评估英国需求及货币政策提供了新的数据。",
+      "eventTime": "2026年8至10月，12月15日发布",
+      "source": "英国国家统计局",
+      "sourceUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026/pdf#page=1",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T07:00:00Z",
+      "evidence": {
+        "title": "Labour market overview, UK",
+        "note": "英国国家统计局估计，8至10月16岁及以上人口失业率为4.7%，较上一季度低0.3个百分点；16至64岁就业率升至75.3%。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-11",
+      "rank": 11,
+      "region": "国际",
+      "category": "宏观",
+      "title": "欧元区10月工业产出环比增0.2%，欧盟整体持平",
+      "summary": "欧盟统计局估算，季调后欧元区10月工业生产环比增长0.2%，低于9月的0.3%。欧盟整体环比持平；欧元区工业生产同比仍下降0.2%。",
+      "whyImportant": "短期产出略有改善，但同比下行，区域工业复苏仍不均衡。",
+      "eventTime": "2026年10月，12月15日发布",
+      "source": "欧盟统计局",
+      "sourceUrl": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-15122026-ap",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "Industrial production up by 0.2% in the euro area and stable in the EU - Euro indicators - Eurostat",
+        "note": "欧盟统计局估算，季调后欧元区10月工业生产环比增长0.2%，低于9月的0.3%。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-12",
+      "rank": 12,
+      "region": "国际",
+      "category": "科技",
+      "title": "欧洲航天局通过决议，推进自主载人航天准备",
+      "summary": "欧洲航天局成员国在罗马通过新决议，支持欧洲开展载人运输能力准备，并推进持续的月球和火星探索。决议提出优先推进计划于2028年发射的罗莎琳德·富兰克林火星车任务。",
+      "whyImportant": "决议给出了发展方向，后续是否进入更大规模实施仍取决于预算和技术准备。",
+      "eventTime": "12月15日罗马部长级会议",
+      "source": "欧洲航天局",
+      "sourceUrl": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "ESA Member States make historic decision for Europe’s future in space exploration",
+        "note": "欧洲航天局成员国在罗马通过新决议，支持欧洲开展载人运输能力准备，并推进持续的月球和火星探索。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-13",
+      "rank": 13,
+      "region": "国际",
+      "category": "公司",
+      "title": "大都会人寿确认美国团体福利门户信息遭泄露",
+      "summary": "大都会人寿在12月15日披露，11月18日发生的网络事件导致其美国团体福利门户中的部分信息外泄。公司表示，事故没有影响继续为客户提供福利的能力。",
+      "whyImportant": "此次披露确认了数据受影响；服务不中断并不代表信息未外泄。",
+      "eventTime": "11月18日事件，12月15日确认",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T06:28:00-08:00",
+      "evidence": {
+        "title": "MetLife confirms data breach after November cyberattack | TechCrunch",
+        "note": "大都会人寿在12月15日披露，11月18日发生的网络事件导致其美国团体福利门户中的部分信息外泄。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-14",
+      "rank": 14,
+      "region": "国际",
+      "category": "宏观",
+      "title": "德国ZEW经济预期指数降至24点，创六个月低位",
+      "summary": "路透社报道，德国ZEW经济研究所的经济预期指数12月降至24点。当前经济形势指标从负33.2点降至负38.1点。",
+      "whyImportant": "市场人士对未来仍较当前乐观，但两项指标同步走弱，说明复苏预期有所降温。",
+      "eventTime": "12月ZEW调查，12月15日公布",
+      "source": "路透社",
+      "sourceUrl": "https://live.euronext.com/en/financial-news/german-investor-morale-falls-six-month-low-december-zew-finds",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "German investor morale falls to six-month low in December, ZEW finds | live",
+        "note": "路透社报道，德国ZEW经济研究所的经济预期指数12月降至24点。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-15",
+      "rank": 15,
+      "region": "中国",
+      "category": "政策",
+      "title": "巴西拟议数字服务税可能波及中国跨境电商",
+      "summary": "《南华早报》报道，巴西国会讨论的数字服务税若实施，可能影响包括希音在内、在当地经营的中国电商平台，也可能影响美国平台。提案尚未成为法律。",
+      "whyImportant": "巴西是中国跨境电商进入拉美的重要市场，实际成本影响取决于最终覆盖范围和征收规则。",
+      "eventTime": "12月15日报道",
+      "source": "南华早报",
+      "sourceUrl": "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T18:30:00+08:00",
+      "evidence": {
+        "title": "Is Brazil’s proposed digital services tax making China’s e-commerce giants nervous? | South China Morning Post",
+        "note": "《南华早报》报道，巴西国会讨论的数字服务税若实施，可能影响包括希音在内、在当地经营的中国电商平台，也可能影响美国平台。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-16",
+      "rank": 16,
+      "region": "国际",
+      "category": "宏观",
+      "title": "纽约州12月制造业指数升至15.9点",
+      "summary": "纽约联储12月调查的总体经营状况指数上升约8点至15.9点。受访企业报告新订单和出货增加，但交货时间拉长，供应也更紧。",
+      "whyImportant": "这是纽约州制造业的地区性信号，显示活动走强和供应约束可以同时出现。",
+      "eventTime": "12月纽约州制造业调查",
+      "source": "纽约联储",
+      "sourceUrl": "https://www.newyorkfed.org/medialibrary/media/survey/empire/empire2026/2026_12_empire-state-manufacturing-survey.pdf#page=1",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "Empire State Manufacturing Survey",
+        "note": "纽约联储12月调查的总体经营状况指数上升约8点至15.9点。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-17",
+      "rank": 17,
+      "region": "国际",
+      "category": "能源",
+      "title": "Shine Fusion获得3.17亿美元股权和债务融资",
+      "summary": "TechCrunch报道，Shine Fusion获得1.87亿美元股权融资和1.30亿美元债务融资。近期资金重点是推进威斯康星州的医用同位素设施，而非立即建设并网发电站。",
+      "whyImportant": "相比直接押注聚变发电，该公司先以医疗供应形成业务；本次融资不代表聚变发电已实现。",
+      "eventTime": "12月15日融资报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T03:00:00-08:00",
+      "evidence": {
+        "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power | TechCrunch",
+        "note": "TechCrunch报道，Shine Fusion获得1.87亿美元股权融资和1.30亿美元债务融资。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-18",
+      "rank": 18,
+      "region": "国际",
+      "category": "宏观",
+      "title": "加拿大11月住宅开工六个月趋势持平",
+      "summary": "加拿大按揭及住房公司表示，11月全国住宅开工的六个月移动平均折年率约24.66万套，与上月走势持平。人口至少1万的地区，前11个月实际累计新开工约21.48万套，同比下降3%。",
+      "whyImportant": "短期指标趋稳，但年初以来的累计降幅显示市场的供给修复仍不充分。",
+      "eventTime": "加拿大11月住宅开工",
+      "source": "加拿大按揭及住房公司",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/media-newsroom/news-releases/2026/housing-starts-construction-data-november-2026",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15",
+      "evidence": {
+        "title": "Housing starts and construction data for November 2026 | CMHC",
+        "note": "加拿大按揭及住房公司表示，11月全国住宅开工的六个月移动平均折年率约24.66万套，与上月走势持平。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-19",
+      "rank": 19,
+      "region": "国际",
+      "category": "AI",
+      "title": "Neuralwatt尝试以软件降低AI推理用电",
+      "summary": "TechCrunch报道，初创公司Neuralwatt正用软件调整GPU的运行速度，在满足响应要求的同时降低用电。公司表示该方法有望在固定供电条件下增加推理容量；效果仍待更大范围实测。",
+      "whyImportant": "在电力受限的数据中心，提升单位用电能完成的任务量，可作为扩建之外的另一种选择。",
+      "eventTime": "12月15日技术报道",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T04:00:00-08:00",
+      "evidence": {
+        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how | TechCrunch",
+        "note": "TechCrunch报道，初创公司Neuralwatt正用软件调整GPU的运行速度，在满足响应要求的同时降低用电。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    },
+    {
+      "id": "2026-12-16-20",
+      "rank": 20,
+      "region": "国际",
+      "category": "政策",
+      "title": "美国密苏里州与弗吉尼亚州加强公共系统网络防护",
+      "summary": "美国两州州长12月15日宣布新的应对措施：密苏里州宣布进入紧急状态，弗吉尼亚州调动国民警卫队网络安全人员。此前多州失业保险服务受网络事件影响。",
+      "whyImportant": "公共服务的连续性成为重点；线上申领中断会直接影响失业人员获取服务。",
+      "eventTime": "美国当地12月15日宣布",
+      "source": "美联社",
+      "sourceUrl": "https://apnews.com/article/cybersecurity-cyberattacks-unemployment-missouri-virginia-governor-1256c8fe80d13b0aa2ee2dee36e22d81",
+      "secondaryUrl": null,
+      "imageUrl": null,
+      "imageCredit": null,
+      "publishedAt": "2026-12-15T22:29:28Z",
+      "evidence": {
+        "title": "Governors of 2 more states announce action over cyberattacks | AP News",
+        "note": "美国两州州长12月15日宣布新的应对措施：密苏里州宣布进入紧急状态，弗吉尼亚州调动国民警卫队网络安全人员。",
+        "checkedAt": "2026-12-16T09:01:29+08:00"
+      }
+    }
+  ],
+  "linksCheckedBy": "browser",
+  "linksCheckedAt": "2026-12-16T09:01:29+08:00",
+  "generatedAt": "2026-12-16 09:01 北京时间"
+}

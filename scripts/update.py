@@ -30,7 +30,8 @@ SOURCE_DOMAINS = {'reuters.com', 'apnews.com', 'bbc.com', 'bbc.co.uk', 'ft.com',
     'brecorder.com', 'ndtvprofit.com', 'oracle.com', 'investing.com', 'yahoo.com',
     'cmegroup.com', 'gamesbeat.com', 'proximafusion.com', 'trezor.io', 'ons.gov.uk',
     'ofgem.gov.uk', 'snb.ch', 'pm.gc.ca', 'bp.com', 'yna.co.kr',
-    'whitehouse.gov', 'gov.uk', 'kodiak.ai', 'antaresindustries.com'}
+    'whitehouse.gov', 'gov.uk', 'kodiak.ai', 'antaresindustries.com',
+    'rdw.nl', 'newyorkfed.org', 'cmhc-schl.gc.ca', 'euronext.com'}
 SECTION_PATHS = {'', '/', '/news', '/technology', '/business', '/world', '/markets', '/river'}
 
 def read(path):
